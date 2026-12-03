@@ -7,11 +7,11 @@
 <meta property="og:title" content="The Raga Tree">
 <meta property="og:description" content="Every raga traced to its parent scale and tradition: Hindustani, Carnatic, Persian, Bengal, Gurmat, Odissi, Tamil pann and more, with notes you can hear, recordings, compositions and history.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://nabilrahman.github.io/raga-tree/"><link rel="canonical" href="https://nabilrahman.github.io/raga-tree/">
+<meta property="og:url" content="https://nabilrahman.com/ragatree"><link rel="canonical" href="https://nabilrahman.com/ragatree">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%238A5A00' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%238A5A00'/%3E%3C/svg%3E">
 <style>html,body{margin:0;padding:0}</style>
-<script>window.RT_EMAILJS = {"publicKey": "4z-MngbIrApmzLgm2", "serviceId": "service_a62tmnd", "templateId": "template_ragatree"};</script>
+<script>window.RT_EMAILJS = {"publicKey": "4z-MngbIrApmzLgm2", "serviceId": "service_a62tmnd", "templateId": "template_ragatree"}; window.RT_DATA_BASE = "https://nabilrahman.github.io/raga-tree/";</script>
 </head>
 <body>
 <title>The Raga Tree</title>
@@ -1797,7 +1797,7 @@ const slug = s => fold(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const nkey = s => fold(s).replace(/[^a-z]/g,'').replace(/oo/g,'u').replace(/ee/g,'i').replace(/w/g,'v').replace(/y/g,'i').replace(/[ah]/g,'').replace(/(.)\1+/g,'$1');
 const mkRel = () => ({eq:new Set(),kin:new Set(),trap:new Set(),res:new Set()});
 async function loadIndex(){
-  let j; try{ const r = await fetch('index.json'); if(!r.ok) return; j = await r.json(); }catch(e){ return; }
+  let j; try{ const r = await fetch((window.RT_DATA_BASE||'')+'index.json'); if(!r.ok) return; j = await r.json(); }catch(e){ return; }
   IXinfo = j;
   const have = new Set(); N.filter(d=>d.t==='car').forEach(d=>[d.n,...(d.aka||[])].forEach(x=>have.add(nkey(x))));
   const siteMela = new Map(N.filter(d=>d.k==='mela').map(d=>[d.num,d.id]));
@@ -1878,7 +1878,7 @@ function go(id){
 // recordings.json: concert recordings from the National Culture Audiovisual Archives (NCAA, Ministry of Culture, India)
 // on the Internet Archive. items: [title, year, archive id, 'h'|'c'|'' tradition, [artists], [raga names]]; byRaga: nkey -> item indexes.
 let REC = null, recP = null;
-const loadRec = () => recP || (recP = fetch('recordings.json').then(r=>r.ok?r.json():null).then(j=>(REC=j)).catch(()=>null));
+const loadRec = () => recP || (recP = fetch((window.RT_DATA_BASE||'')+'recordings.json').then(r=>r.ok?r.json():null).then(j=>(REC=j)).catch(()=>null));
 const recOK = d => (d.t==='hin'||d.t==='car') && (d.k==='raga'||d.k==='mela');
 function recFor(d){
   if(!REC || !recOK(d)) return [];
@@ -1935,7 +1935,7 @@ document.addEventListener('click', e=>{ const b = e.target.closest('button.artis
 // ---------- compositions and songs ----------
 // songs.json: per raga id, parsed from the raga's Wikipedia article. f: [song, film, year, composer, singers, language]; c: composition lines.
 let SONGS = null, songP = null;
-const loadSongs = () => songP || (songP = fetch('songs.json').then(r=>r.ok?r.json():null).then(j=>(SONGS=j)).catch(()=>null));
+const loadSongs = () => songP || (songP = fetch((window.RT_DATA_BASE||'')+'songs.json').then(r=>r.ok?r.json():null).then(j=>(SONGS=j)).catch(()=>null));
 const songLi = r => { const q = encodeURIComponent([r[0], r[1]].filter(Boolean).join(' ') + (r[1]?' song':''));
   const meta = [r[1] ? (r[2] ? `${r[1]} (${r[2]})` : r[1]) : '', r[3], r[4], r[5]].filter(Boolean).map(esc).join(' · ');
   return `<li><a href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">${esc(r[0])}</a>${meta?`<span class="sm">${meta}</span>`:''}</li>`; };
@@ -1965,7 +1965,7 @@ function fillSongs(d){
 // ---------- Carnatic kritis (karnatik.com raga index) ----------
 // kritis.json r: [raga name, [[title, tala, composer, karnatik page number, note]], [film song lines]]; byKey: nkey -> r indexes.
 let KR = null, krP = null;
-const loadKritis = () => krP || (krP = fetch('kritis.json').then(r=>r.ok?r.json():null).then(j=>(KR=j)).catch(()=>null));
+const loadKritis = () => krP || (krP = fetch((window.RT_DATA_BASE||'')+'kritis.json').then(r=>r.ok?r.json():null).then(j=>(KR=j)).catch(()=>null));
 const kritiLi = k => `<li><a href="https://www.karnatik.com/c${encodeURIComponent(k[3])}.shtml" target="_blank" rel="noopener">${esc(k[0])}</a><span class="sm">${[k[1]&&k[1]+' tala',k[2],k[4]].filter(Boolean).map(esc).join(' · ')}</span></li>`;
 function fillKritis(d){
   const box = document.getElementById('kritis'); if(!box || d.t!=='car' || !(d.k==='raga'||d.k==='mela')) return;
