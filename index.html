@@ -11,7 +11,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%238A5A00' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%238A5A00'/%3E%3C/svg%3E">
 <style>html,body{margin:0;padding:0}</style>
-<script>window.RT_EMAILJS = {"publicKey": "", "serviceId": "", "templateId": ""};</script>
+<script>window.RT_EMAILJS = {"publicKey": "4z-MngbIrApmzLgm2", "serviceId": "service_a62tmnd", "templateId": "template_ragatree"};</script>
 </head>
 <body>
 <title>The Raga Tree</title>
@@ -496,7 +496,7 @@ h2,h3,.dname{font-weight:400}
   <div class="notes">
     <div><b>Scales are not ragas.</b> Two ragas can share every note and still sound different, because a raga is defined by its phrases, its important notes and its ornaments. Bhupali and Deshkar are the classic example.</div>
     <div><b>Notation.</b> Choose how notes are named at the top of the page: spelled out (Sa ♭Re Re), Western (with Sa as C), or compact sargam (S r R). Carnatic names (R1, G3, M2…) sit under each note. A dot before a note means the lower octave; an apostrophe after it means the upper.</div>
-    <div><b>Persian modes</b> use koron (slightly flat) notes that fall between the twelve positions. They are marked with a diamond, and their positions are approximate.</div>
+    <div><b>Persian modes</b> use koron (slightly flat) notes that fall between the twelve positions. They are marked with a diamond (a ring in the By scale cards), and their positions are approximate.</div>
     <div><b>Bengal sources.</b> Folk entries draw on Banglapedia’s articles on <a href="https://en.banglapedia.org/index.php/Folk_Music">folk music</a>, <a href="https://en.banglapedia.org/index.php/Bhatiyali">Bhatiyali</a>, <a href="https://en.banglapedia.org/index.php/Bhawaiya">Bhawaiya</a>, <a href="https://en.banglapedia.org/index.php/Baul_Song">Baul</a> and <a href="https://en.banglapedia.org/index.php/Kirtan">Kirtan</a>. Nazrul’s ragas come from The Daily Star (<a href="https://www.thedailystar.net/a-bud-yet-to-bloom-br-ragas-created-by-nazrul-5693">2014</a>, <a href="https://www.thedailystar.net/arts-entertainment/news/yakub-ali-khans-insights-ragas-created-nazrul-1951881">2020</a>, <a href="https://www.thedailystar.net/news-detail-143077">2010</a>). You can search in Bengali script too.</div>
     <div><b>Coverage.</b> The family tree shows 23 of the 72 Carnatic melakartas, mostly ones that match Hindustani thaats or ragas. All 72, plus <span id="ixcount">about 2,000</span> more entries, come from Wikipedia’s <a href="https://en.wikipedia.org/wiki/List_of_Janya_ragas">List of Janya ragas</a> and <a href="https://en.wikipedia.org/wiki/List_of_ragas_in_Hindustani_classical_music">List of ragas in Hindustani classical music</a> (both CC BY-SA 4.0). They appear in search, the full list and Find by notes. Index entries are short: the Carnatic ones carry their scales, the Hindustani ones only their names. Scholars and gharanas disagree on some thaat assignments; these follow Bhatkhande.</div>
   </div>
@@ -604,7 +604,7 @@ const GLOSS = [
  {k:'parent',n:'Parent scale',m:['parent scale','parent scales'],d:'A full seven-note scale that a family of ragas draws its notes from.'},
  {k:'thaat',n:'Thaat',m:['thaat','thaats'],d:'A Hindustani parent scale. Bhatkhande sorted ragas into ten of them in the early 1900s.'},
  {k:'melakarta',n:'Melakarta',m:['melakarta','melakartas','mela'],d:'A Carnatic parent scale. There are 72, one for every allowed combination of seven notes.'},
- {k:'janya',n:'Janya raga',m:['janya'],d:'A Carnatic raga derived from a melakarta, by leaving notes out or changing their order.'},
+ {k:'janya',n:'Janya raga',m:['janya'],d:'A Carnatic raga derived from a melakarta, by leaving notes out, changing their order, or adding a note from outside it.'},
  {k:'dastgah',n:'Dastgah',m:['dastgah','dastgahs'],d:'One of the seven main modes of Persian classical music: a family of short melodies (gushehs) built around one set of notes.'},
  {k:'avaz',n:'Avaz',m:['avaz'],d:'A smaller Persian mode that branches off a dastgah.'},
  {k:'gusheh',n:'Gusheh',m:['gusheh','gushehs'],d:'A short melody inside a Persian dastgah. A performance moves from one to the next.'},
@@ -646,10 +646,10 @@ const add = o => N.push(o);
 add({id:'root',n:'The Raga Tree',k:'root'});
 
 // Traditions
-add({id:'hin',n:'Hindustani',p:'root',k:'trad',t:'hin',txt:"North Indian classical music. In the early 1900s Vishnu Narayan Bhatkhande sorted its ragas into ten thaats (parent scales). It's a teaching tool more than a law, and several ragas fit none of them."});
-add({id:'car',n:'Carnatic',p:'root',k:'trad',t:'car',txt:"South Indian classical music. Its 72 melakartas are every possible seven-note scale built from the allowed note variants. All other ragas are janya (derived) ragas of one of them. 24 melakartas are shown here."});
-add({id:'per',n:'Persian',p:'root',k:'trad',t:'per',txt:"The Iranian dastgah system: seven dastgahs and five avaz. Each is a family of short melodic units (gusheh), learned as a whole repertoire called the radif. It's a separate tradition from the raga, but works in a similar way: a mode is known by how it moves, not only by its scale."});
-add({id:'afg',n:'Afghan',p:'root',k:'trad',t:'afg',kin:['hin'],txt:"Kabul's classical music uses Hindustani ragas, names and theory directly. In the 1860s Amir Sher Ali Khan brought court musicians from India; their descendants settled in Kabul's Kharabat quarter and became the hereditary home of Afghan art music. Ragas are sung through Dari ghazals, often led by rubab and tabla, in a more rhythmic, song-like style than North Indian alap. Ustad Mohammad Hussain Sarahang is its best-known singer."});
+add({id:'hin',n:'Hindustani',p:'root',k:'trad',t:'hin',cite:[{t:'Wikipedia: Hindustani classical music',u:'https://en.wikipedia.org/wiki/Hindustani_classical_music'},{t:'Wikipedia: Thaat',u:'https://en.wikipedia.org/wiki/Thaat'}],txt:"North Indian classical music. In the early 1900s Vishnu Narayan Bhatkhande sorted its ragas into ten thaats (parent scales). It's a teaching tool more than a law, and several ragas fit none of them."});
+add({id:'car',n:'Carnatic',p:'root',k:'trad',t:'car',cite:[{t:'Wikipedia: Carnatic music',u:'https://en.wikipedia.org/wiki/Carnatic_music'},{t:'Wikipedia: Melakarta',u:'https://en.wikipedia.org/wiki/Melakarta'}],txt:"South Indian classical music. Its 72 melakartas are every possible seven-note scale built from the allowed note variants. All other ragas are janya (derived) ragas of one of them. 23 melakartas are shown here."});
+add({id:'per',n:'Persian',p:'root',k:'trad',t:'per',cite:[{t:'Wikipedia: Dastgah',u:'https://en.wikipedia.org/wiki/Dastgah'},{t:'Wikipedia: Persian traditional music',u:'https://en.wikipedia.org/wiki/Persian_traditional_music'}],txt:"The Iranian dastgah system: seven dastgahs and five avaz. Each is a family of short melodic units (gusheh), learned as a whole repertoire called the radif. It's a separate tradition from the raga, but works in a similar way: a mode is known by how it moves, not only by its scale."});
+add({id:'afg',n:'Afghan',p:'root',k:'trad',t:'afg',cite:[{t:'John Baily, Afghan music (oart.eu)',u:'https://oart.eu/'}],kin:['hin'],txt:"Kabul's classical music uses Hindustani ragas and theory, sometimes under different names (Bhairavi becomes Bairami, Bhairav becomes Beiru). In the 1860s Amir Sher Ali Khan brought court musicians from India; their descendants settled in Kabul's Kharabat quarter, which became the hereditary home of Afghan art music. Ragas are sung through Dari ghazals, accompanied by rubab, harmonium and tabla. Ustad Mohammad Hussain Sarahang is its best-known singer."});
 
 // Hindustani thaats
 const TH = [
@@ -664,7 +664,7 @@ const TH = [
  ['marwa','Marwa','S r G M P D N','Komal Re, tivra Ma, natural Dha. Sunset ragas, usually without Pa.'],
  ['todi','Todi','S r g M P d N','Komal Re, Ga and Dha with tivra Ma. Morning ragas.'],
 ];
-TH.forEach(([id,n,s,txt])=>add({id:'th-'+id,n:n+' thaat',p:'hin',k:'thaat',t:'hin',notes:ns(s),up:s+" S'",down:rev(s+" S'"),txt}));
+TH.forEach(([id,n,s,txt])=>add({id:'th-'+id,n:n+' thaat',p:'hin',k:'thaat',t:'hin',notes:ns(s),up:s+" S'",down:rev(s+" S'"),txt,cite:[{t:'Wikipedia: Thaat',u:'https://en.wikipedia.org/wiki/Thaat'}]}));
 add({id:'h-out',n:'Outside the ten thaats',short:'Outside thaats',p:'hin',k:'group',t:'hin',txt:"Ragas whose notes match none of Bhatkhande's ten scales. Many came into Hindustani music from Carnatic music in the 20th century."});
 
 const H = (id,n,p,s,up,down,time,txt,o={}) => add(Object.assign({id,n,p:p.startsWith('h-')?p:'th-'+p,k:'raga',t:'hin',notes:ns(s),up,down,time,txt},o));
@@ -675,7 +675,7 @@ H('durga','Durga','bilawal','S R m P D',"S R m P D S'","S' D P m R S",'Night',"F
 H('deshkar','Deshkar','bilawal','S R G P D',"S R G P D S'","S' D P G R S",'Morning',"Same five notes as Bhupali, but it leans on Dha and Pa and avoids Bhupali's phrases. The standard example of two ragas with one scale.");
 H('hamsadhwani-h','Hamsadhwani','bilawal','S R G P N',"S R G P N S'","S' N P G R S",'Evening',"Borrowed from Carnatic music in the 20th century, name unchanged.");
 // Kalyan
-H('yaman','Yaman','kalyan','S R G M P D N',".N R G M D N S'","S' N D P M G R S",'Evening',"Usually the first raga a Hindustani student learns. Sa and Pa are lightly touched in the ascent. Its Carnatic twin is Kalyani.",{aka:['Kalyan','Iman']});
+H('yaman','Yaman','kalyan','S R G M P D N',".N R G M D N S'","S' N D P M G R S",'Evening',"Often one of the first ragas a Hindustani student learns. Sa and Pa are often skipped in the ascent. Its Carnatic twin is Kalyani.",{aka:['Kalyan','Iman']});
 H('bhupali','Bhupali','kalyan','S R G P D',"S R G P D S'","S' D P G R S",'Evening',"The major pentatonic scale. Centres on Ga, unlike Deshkar which has the same notes.",{aka:['Bhoop']});
 H('shuddh-kalyan','Shuddh Kalyan','kalyan','S R G M P D N',"S R G P D S'","S' N D P M G R S",'Evening',"Ascends like Bhupali, descends like Yaman.");
 H('hindol','Hindol','kalyan','S G M D N',"S G M D N M D S'","S' N D M G S",'Morning',"Not the same as Carnatic Hindolam, which is Malkauns.");
@@ -687,14 +687,14 @@ H('tilang','Tilang','khamaj','S G m P n N',"S G m P N S'","S' n P m G S",'Night'
 H('rageshree','Rageshree','khamaj','S R G m D n',"S G m D n S'","S' n D m G R S",'Night',"No Pa.");
 H('jhinjhoti','Jhinjhoti','khamaj','S R G m P D n',"S R m P D S'","S' n D P m G R S .n .D",'Night',"Much of its life is in the lower octave.");
 // Kafi
-H('kafi','Kafi','kafi','S R g m P D n',"S R g m P D n S'","S' n D P m g R S",'Night',"The raga of Kafi thaat. Widely used in folk-based and devotional song, and in Sufi kafi poetry.");
-H('bageshri','Bageshri','kafi','S R g m P D n',"S g m D n S'","S' n D m P D g m g R S",'Night',"Pa is used sparingly. Close to Carnatic Sriranjani.");
+H('kafi','Kafi','kafi','S R g m P D n',"S R g m P D n S'","S' n D P m g R S",'Night',"The raga of Kafi thaat. Widely used in folk-based and devotional song.");
+H('bageshri','Bageshri','kafi','S R g m P D n',"S g m D n S'","S' n D m P D g m g R S",'Night',"Pa is used sparingly. Carnatic Sriranjani has the same notes without Pa.");
 H('bhimpalasi','Bhimpalasi','kafi','S R g m P D n',".n S g m P n S'","S' n D P m g R S",'Afternoon',"Re and Dha are skipped going up. Same movement as Carnatic Abheri.");
 H('miyan-malhar','Miyan ki Malhar','kafi','S R g m P D n N',"S R P m R P n D N S'","S' n P m P g m R S",'Monsoon',"Attributed to Tansen. Uses both Nis side by side; the main raga of the rains.");
 H('brindavani','Brindavani Sarang','kafi','S R m P n N',".N S R m P N S'","S' n P m R S",'Midday',"No Ga or Dha.");
 H('madhmad','Madhmad Sarang','kafi','S R m P n',"S R m P n S'","S' n P m R S",'Midday',"Same notes and shape as Carnatic Madhyamavati.");
 H('megh','Megh','kafi','S R m P n',"S R m P n S'","S' n P m R S",'Monsoon',"Same notes as Madhmad Sarang, told apart by a heavy oscillation on Re and touches of komal Ga.");
-H('abhogi-h','Abhogi','kafi','S R g m D',"S R g m D S'","S' D m g R S",'Night',"Borrowed from Carnatic music, name unchanged.");
+H('abhogi-h','Abhogi','kafi','S R g m D',"S R g m D S'","S' D m g R S",'Night',"Borrowed from Carnatic music; in Hindustani music usually called Abhogi Kanada.",{aka:['Abhogi Kanada']});
 H('patdeep','Patdeep','kafi','S R g m P D N',".N S g m P N S'","S' N D P m g R S",'Afternoon',"Kafi with natural Ni. The scale is the melodic minor, same as Carnatic Gourimanohari.");
 H('dhani','Dhani','kafi','S g m P n',".n S g m P n S'","S' n P m g S",'Afternoon',"The minor pentatonic scale. Same as Carnatic Shuddha Dhanyasi.");
 H('shivaranjani-h','Shivaranjani','kafi','S R g P D',"S R g P D S'","S' D P g R S",'Night',"Borrowed from Carnatic music. Common in film songs.");
@@ -707,7 +707,7 @@ H('bhairavi-h','Bhairavi','bhairavi','S r g m P d n',"S r g m P d n S'","S' n d 
 H('malkauns','Malkauns','bhairavi','S g m d n',"S g m d n S'","S' n d m g S",'Late night',"Five notes, no Re or Pa. Same raga as Carnatic Hindolam.",{aka:['Malkosh']});
 H('bilaskhani','Bilaskhani Todi','bhairavi','S r g m P d n',"S r g P d S'","S' r' n d m g r S",'Morning',"Sounds like Todi but uses Bhairavi's notes. Attributed to Tansen's son Bilas Khan.");
 // Bhairav
-H('bhairav','Bhairav','bhairav','S r G m P d N',"S r G m P d N S'","S' N d P m G r S",'Dawn',"Komal Re and Dha are sung with a slow oscillation. Same scale and raga as Carnatic Mayamalavagowla.");
+H('bhairav','Bhairav','bhairav','S r G m P d N',"S r G m P d N S'","S' N d P m G r S",'Dawn',"Komal Re and Dha are sung with a slow oscillation. Same scale as Carnatic Mayamalavagowla.");
 H('ahir-bhairav','Ahir Bhairav','bhairav','S r G m P D n',"S r G m P D n S'","S' n D P m G r S",'Morning',"Bhairav below, Kafi above. Same scale as Carnatic Chakravakam.");
 H('gunkali','Gunkali','bhairav','S r m P d',"S r m P d S'","S' d P m r S",'Morning',"Five notes, no Ga or Ni.");
 H('basant-mukhari','Basant Mukhari','bhairav','S r G m P d n',"S r G m P d n S'","S' n d P m G r S",'Morning',"Bhairav with komal Ni. Not one of the ten thaats; placed under Bhairav as its nearest. Same scale as Carnatic Vakulabharanam.");
@@ -756,7 +756,7 @@ H('puriya-kalyan','Puriya Kalyan','marwa','S r G M P D N',".N r G M D N S'","S' 
 // Outside
 H('chandrakauns','Chandrakauns','h-out','S g m d N',"S g m d N S'","S' N d m g S",'Late night',"Malkauns with natural Ni. A modern raga.");
 H('madhukauns','Madhukauns','h-out','S g M P n',"S g M P n S'","S' n P M g S",'Night',"Five notes with tivra Ma. A modern raga.");
-H('vachaspati-h','Vachaspati','h-out','S R G M P D n',"S R G M P D n S'","S' n D P M G R S",'Night',"From Carnatic Vachaspati.");
+H('vachaspati-h','Vachaspati','h-out','S R G M P D n',"S G M P n S'","S' n D P M G R S",'Late afternoon',"From Carnatic Vachaspati.");
 H('kirwani','Kirwani','h-out','S R g m P d N',"S R g m P d N S'","S' N d P m g R S",'Night',"From Carnatic Keeravani. The scale is the Western harmonic minor.");
 H('charukeshi','Charukeshi','h-out','S R G m P d n',"S R G m P d n S'","S' n d P m G R S",'Any time',"From Carnatic Charukesi.");
 H('saraswati-h','Saraswati','h-out','S R M P D n',"S R M P D S'","S' n D P M R S",'Night',"From Carnatic Saraswati.");
@@ -797,9 +797,9 @@ C('shuddha-saveri','Shuddha Saveri','m29','S R m P D','S R2 M1 P D2 S','S D2 P M
 C('hamsadhwani-c','Hamsadhwani','m29','S R G P N','S R2 G3 P N3 S','S N3 P G3 R2 S',"Created by Ramaswami Dikshitar in the 18th century; later taken into Hindustani music.");
 C('madhyamavati','Madhyamavati','m22','S R m P n','S R2 M1 P N2 S','S N2 P M1 R2 S',"Same as Hindustani Madhmad Sarang. Traditionally sung near the end of a concert, as an auspicious close.");
 C('abheri','Abheri','m22','S R g m P D n','S G2 M1 P N2 S','S N2 D2 P M1 G2 R2 S',"Same movement as Hindustani Bhimpalasi.");
-C('sriranjani','Sriranjani','m22','S R g m D n','S R2 G2 M1 D2 N2 S','S N2 D2 M1 G2 R2 S',"No Pa. Close to Hindustani Bageshri.");
+C('sriranjani','Sriranjani','m22','S R g m D n','S R2 G2 M1 D2 N2 S','S N2 D2 M1 G2 R2 S',"No Pa. Hindustani Bageshri has the same notes, with Pa used sparingly.");
 C('abhogi-c','Abhogi','m22','S R g m D','S R2 G2 M1 D2 S','S D2 M1 G2 R2 S',"Taken into Hindustani music under the same name.");
-C('shivaranjani-c','Shivaranjani','m22','S R g P D','S R2 G2 P D2 S','S D2 P G2 R2 S',"Taken into Hindustani music under the same name.");
+C('shivaranjani-c','Shivaranjani','m22','S R g P D','S R2 G2 P D2 S','S D2 P G2 R2 S',"Also sung in Hindustani music under the same name.");
 C('shuddha-dhanyasi','Shuddha Dhanyasi','m22','S g m P n','S G2 M1 P N2 S','S N2 P M1 G2 S',"Same as Hindustani Dhani.");
 C('brindavana-saranga','Brindavana Saranga','m22','S R g m P n N','S R2 M1 P N3 S','S N2 P M1 R2 G2 R2 S',"Close to Hindustani Brindavani Sarang, with a turn through G2 in the descent.");
 C('sri','Sri','m22','S R g m P D n','S R2 M1 P N2 S','S N2 P D2 N2 P M1 R2 G2 R2 S',"One of the oldest Carnatic ragas. Not the same as Hindustani Shree.",{aka:['Shri']});
@@ -811,23 +811,23 @@ C('bhupalam','Bhupalam','m8','S r g P d','S R1 G2 P D1 S','S D1 P G2 R1 S',"Same
 C('revagupti','Revagupti','m15','S r G P d','S R1 G3 P D1 S','S D1 P G3 R1 S',"Same five notes as Hindustani Rewa.");
 C('saveri','Saveri','m15','S r G m P d N','S R1 M1 P D1 S','S N3 D1 P M1 G3 R1 S',"Skips Ga and Ni going up; its ascent matches Hindustani Gunkali.");
 C('malahari','Malahari','m15','S r G m P d','S R1 M1 P D1 S','S D1 P M1 G3 R1 S',"Among the first ragas a beginner learns, through Purandara Dasa's gitams.");
-C('kambhoji','Kambhoji','m28','S R G m P D n N','S R2 G3 M1 P D2 S','S N2 D2 P M1 G3 R2 S N3 P D2 S',"A major concert raga. Natural Ni appears only in a phrase that dips below Sa.");
+C('kambhoji','Kambhoji','m28','S R G m P D n N','S R2 G3 M1 P D2 S','S N2 D2 P M1 G3 R2 S .N3 .P .D2 S',"A major concert raga. Natural Ni appears only in a phrase that dips below Sa.");
 C('arabhi','Arabhi','m29','S R G m P D N','S R2 M1 P D2 S','S N3 D2 P M1 G3 R2 S',"Goes up like Shuddha Saveri and comes down through the full major scale.");
 C('bilahari','Bilahari','m29','S R G m P D N','S R2 G3 P D2 S','S N3 D2 P M1 G3 R2 S',"Goes up like Mohanam and comes down through the full major scale.");
 C('kaushikadhwani','Kaushikadhwani','m29','S G m D N','S G3 M1 D2 N3 S','S N3 D2 M1 G3 S',"Same five notes as Hindustani Bhinna Shadja.");
-C('kanada-c','Kanada','m22','S R g m P D n','S R2 G2 M1 D2 N2 S','S N2 P M1 G2 M1 R2 S',"Shares its name with the Hindustani Kanada family (Darbari Kanada, Nayaki Kanada and others), which sounds quite different.");
+C('kanada-c','Kanada','m22','S R g m P D n','S R2 G2 M1 D2 N2 S','S N2 P M1 G2 M1 R2 S',"Shares its name with the Hindustani Kanada family (Darbari Kanada, Nayaki Kanada and others).");
 C('kapi','Kapi','m22','S R g m P D n N','S R2 M1 P N3 S','S N2 D2 N2 P M1 G2 R2 S',"Freely uses notes from outside its parent. Close in feel to Hindustani Pilu, and often used for lighter pieces.");
 C('jonpuri','Jonpuri','m20','S R g m P d n','S R2 M1 P D1 N2 S','S N2 D1 P M1 G2 R2 S',"Taken from Hindustani Jaunpuri.");
-C('hamir-kalyani','Hamir Kalyani','m65','S R G m M P D N','S P M2 P D2 N3 S','S N3 D2 P M2 P G3 M1 R2 S',"The Carnatic counterpart of Hindustani Kedar.");
+C('hamir-kalyani','Hamir Kalyani','m65','S R G m M P D N','S P M2 P D2 N3 S','S N3 D2 P M2 M1 G3 P M1 R2 S',"The Carnatic counterpart of Hindustani Kedar.");
 C('yamunakalyani','Yamunakalyani','m65','S R G m M P D N','S R2 G3 P M2 G3 P D2 N3 D2 S','S N3 D2 P M2 G3 M1 R2 S',"The Carnatic counterpart of Hindustani Yaman Kalyan. Shuddha Ma appears sparingly on the way down.");
 C('mohanakalyani','Mohanakalyani','m65','S R G M P D N','S R2 G3 P D2 S','S N3 D2 P M2 G3 R2 S',"Mohanam going up, Kalyani coming down. Same idea as Hindustani Shuddh Kalyan.");
 
 // Persian
-const P = (id,n,p,k,notes,txt,o={}) => add(Object.assign({id,n,p,k,t:'per',notes,txt},o));
-P('shur','Shur','per','dastgah',[0,1.5,3,5,7,8,10],"The largest dastgah and the parent of four avaz. Its second note is koron (slightly flat), between komal and shuddh Re. Without that, the scale would be Hindustani Bhairavi thaat.");
+const P = (id,n,p,k,notes,txt,o={}) => add(Object.assign({id,n,p,k,t:'per',notes,txt,cite:[...(id==='shur'?[{t:'Wikipedia: Dastgah-e Shur',u:'https://en.wikipedia.org/wiki/Dastgah-e_Shur'}]:[]),{t:'Wikipedia: Dastgah',u:'https://en.wikipedia.org/wiki/Dastgah'},{t:'Wikipedia: Persian traditional music',u:'https://en.wikipedia.org/wiki/Persian_traditional_music'}]},o));
+P('shur','Shur','per','dastgah',[0,1.5,3,5,7,8,10],"The largest dastgah and the parent of four avaz. Its second note is koron (slightly flat), between komal and shuddh Re. With a komal Re in its place, the scale would be Hindustani Bhairavi thaat.");
 P('abu-ata','Abu Ata','shur','avaz',null,"Avaz derived from Shur. Uses Shur's notes but centres on a different note.");
 P('bayat-tork','Bayat-e Tork','shur','avaz',null,"Avaz derived from Shur. Uses Shur's notes but centres on a different note.");
-P('afshari','Afshari','shur','avaz',null,"Avaz derived from Shur. Uses Shur's notes but centres on a different note.");
+P('afshari','Afshari','shur','avaz',null,"Avaz derived from Shur. Centres on a different note, and one of its notes shifts between koron and natural.");
 P('dashti','Dashti','shur','avaz',null,"Avaz derived from Shur, centred on its fifth. Strongly linked with Iranian folk singing.");
 P('homayun','Homayun','per','dastgah',[0,1.5,4,5,7,8,10],"Koron second, natural third, flat sixth and seventh. Close to the Hijaz sound, and to Carnatic Vakulabharanam with a softer second.");
 P('bayat-esfahan','Bayat-e Esfahan','homayun','avaz',null,"Avaz derived from Homayun, built on its fourth degree.",{aka:['Esfahan']});
@@ -839,7 +839,7 @@ P('nava','Nava','per','dastgah',null,"Related to Shur's family. Often described 
 
 // Bengal
 const BP = 'Banglapedia', DS = 'The Daily Star';
-add({id:'ben',n:'Bengal',p:'root',k:'trad',t:'ben',aka:['বাংলা','Bangla'],txt:"Folk and devotional song of Bengal, in Bangladesh and West Bengal. Folk genres are known by their tune (sur), region and purpose rather than by fixed ragas, so most entries here show no note dots. Links to ragas are resemblances reported in Banglapedia. Banglapedia also says some classical ragas were named after folk music: Abher, Saveri, Malavi, Kanadi, Pahadi, Madh and Bangal. It gives four basic note groups for folk tunes: Sa Re Ma Pa, Sa Ga Ma Pa, Sa Re Ga Pa, and Sa Re Ga Ma Pa."});
+add({id:'ben',n:'Bengal',p:'root',k:'trad',t:'ben',cite:[{t:'Banglapedia: Folk Music',u:'https://en.banglapedia.org/index.php/Folk_Music'}],aka:['বাংলা','Bangla'],txt:"Folk and devotional song of Bengal, in Bangladesh and West Bengal. Folk genres are known by their tune (sur), region and purpose rather than by fixed ragas, so most entries here show no note dots. Links to ragas are resemblances reported in Banglapedia. Banglapedia also says some classical ragas were named after folk music: Abher, Saveri, Malavi, Kanadi, Pahadi, Madh and Bangal. It gives four basic note groups for folk tunes: Sa Re Ma Pa, Sa Ga Ma Pa, Sa Re Ga Pa, and Sa Re Ga Ma Pa."});
 add({id:'b-genres',n:'Folk and devotional genres',short:'Genres',p:'ben',k:'group',t:'ben',txt:"Song forms of Bengal, each tied to a region, a purpose and a way of singing."});
 add({id:'b-modes',n:'Folk modes',short:'Folk modes',p:'ben',k:'group',t:'ben',txt:"Named tunes that Banglapedia prints as note phrases."});
 add({id:'b-nazrul',n:'Ragas created by Nazrul',short:'Nazrul’s ragas',p:'ben',k:'group',t:'ben',aka:['Nazrul'],src:DS,txt:"Kazi Nazrul Islam (1899–1976) blended existing ragas into new ones for his songs. Accounts of how many he made vary between 14 and 19, and most survive only in his books. None of the sources give their notes."});
@@ -849,17 +849,17 @@ const G = (id,n,o) => add(Object.assign({id,n,p:'b-genres',k:'genre',t:'ben',not
 G('bhatiyali','Bhatiyali',{aka:['ভাটিয়ালি','Bhatiali','Bhatiali gaan'],region:'Eastern Bengal, strongest in Mymensingh and Sylhet',tempo:'Slow',sing:'Sung alone',
   txt:"The boatmen’s song of eastern Bengal, sung while sailing downstream and known for its long, drawn-out notes. Banglapedia compares it with Jhinjhit, Des, Bhairavi and Bhupali, and with the tunes of Khamaj, Kafi, Pilu, Bhimpalasi and Patdeep. Murshidi and bichchhedi songs are counted as forms of it."});
 G('bhawaiya','Bhawaiya',{aka:['ভাওয়াইয়া','Bhaoaiya'],region:'North Bengal: Rangpur and Cooch Behar, also Dinajpur, Rajshahi and Pabna',tempo:'Slow, or fast in the chatka type',inst:'Dotara',
-  txt:"Song of north Bengal; the name comes from bhava, emotion. One type is slow and full of longing; the chatka type skips along quickly; kshirol mixes the two. Known for breaks in the voice. No source gives it a raga."});
+  txt:"Song of north Bengal; the name comes from bhava, emotion. One type is slow and full of longing; the chatka type skips along quickly; kshirol mixes the two. Known for long, drawn-out notes full of longing. No source gives it a raga."});
 G('baul','Baul',{aka:['বাউল','Lalon geeti','Lalon giti','লালন গীতি'],region:'Centred on Kushtia and Birbhum',inst:'Ektara, sometimes a small drum (banya) at the waist',
-  txt:"Mystic devotional song of the Bauls. Its long, stretched tunes are compared with Bhatiyali and with kirtan. Banglapedia says Baul songs resemble Bihag, Khamaj, Bhairavi and Bilawal, and sometimes Bhimpalasi. Lalon Shah (1774–1890) is its best-known poet, with 2,000 to 2,500 songs attributed to him."});
+  txt:"Mystic devotional song of the Bauls. Its long, stretched tunes are compared with Bhatiyali and with kirtan. Banglapedia says Baul songs resemble Bihag, Khamaj, Bhairavi and Bilawal. Lalon Shah (1774–1890) is its best-known poet, with 2,000 to 2,500 songs attributed to him."});
 G('jhumur','Jhumur',{aka:['ঝুমুর'],tempo:'Fast',txt:"Song and dance of western Bengal. Banglapedia finds traces of Khamaj and Pilu in it."});
 G('kirtan','Kirtan',{aka:['কীর্তন','Padavali kirtan','Lila kirtan','Nam kirtan'],tempo:'Slow, medium and fast',
-  txt:"Vaishnava devotional song. Nam kirtan sings the names of God; lila (padavali) kirtan sets poems of Radha and Krishna. Of all these genres it is closest to classical music: it uses ragas, though loosely, and the whole scale. Ragas named in it include Todi, Kamod, Shree, Pahadi and Patamanjari. Its schools include Garanhati (close to dhrupad), Manoharshahi and Reneti."});
+  txt:"Vaishnava devotional song. Nam kirtan sings the names of God; lila (padavali) kirtan sets poems of Radha and Krishna. Of all these genres it is closest to classical music: it uses ragas, though loosely, and the whole scale. Ragas named in it include Todi, Kamod, Shree, Pahadi and Patamanjari. Its schools include Gadanhati (close to dhrupad), Manoharshahi and Reneti."});
 G('sari','Sari',{aka:['সারি','Sari gaan'],region:'The low marshlands of Sylhet and Mymensingh',tempo:'Fast',txt:"Rowing and work song, sung to the rhythm of the oars."});
 G('bhadu','Bhadu',{aka:['ভাদু'],region:'Bankura, Purulia, southern Birbhum and western Burdwan',season:'The month of Bhadra',txt:"Seasonal song named after the month of Bhadra. An older source says it is sung in the mode of Bhatiyali."});
 G('gambhira','Gambhira',{aka:['গম্ভীরা'],region:'Rajshahi and Malda',sing:'Sung in chorus',txt:"Chorus song from Rajshahi and Malda, often commenting on everyday and social life."});
 G('jari','Jari',{aka:['জারি','Jarigan'],region:'Dhaka, Mymensingh, Sylhet, Faridpur and Murshidabad',txt:"Narrative song, often of mourning, sung in groups."});
-G('murshidi','Murshidi',{aka:['মুর্শিদি','Marfati','মারফতি'],sing:'Sung alone',txt:"Sufi devotional song addressed to the spiritual guide (murshid). Banglapedia counts it as a form of Bhatiyali."});
+G('murshidi','Murshidi',{aka:['মুর্শিদি'],sing:'Sung alone',txt:"Sufi devotional song addressed to the spiritual guide (murshid). Banglapedia counts it as a form of Bhatiyali. Marfati is a closely related genre."});
 
 const FM = (id,n,phrase,txt,o={}) => add(Object.assign({id,n,p:'b-modes',k:'fmode',t:'ben',notes:null,phrase,src:BP,txt},o));
 FM('jhinjhit-folk','Jhinjhit (folk form)','Sa Ra Ma / Pa Ma Ga Ra Sa Na Dha / Dha Sa Sa Ra Ga, Ra Ga Ma',"The folk form of Jhinjhit (Hindustani Jhinjhoti). Ra and Na in the phrase are Re and Ni.",{aka:['ঝিঁঝিট','Jhinjhit']});
@@ -888,7 +888,7 @@ const LINKS = {
  eq:[['yaman','m65'],['bhupali','mohanam'],['malkauns','hindolam'],['durga','shuddha-saveri'],['madhmad','madhyamavati'],['bhimpalasi','abheri'],['hamsadhwani-h','hamsadhwani-c'],['kirwani','m21'],['charukeshi','m26'],['abhogi-h','abhogi-c'],['shivaranjani-h','shivaranjani-c'],['dhani','shuddha-dhanyasi'],['bhairav','m15'],['saraswati-h','saraswati-c'],['kafi','m22'],['bhupal-todi','bhupalam'],['rewa','revagupti'],['bhinna-shadja','kaushikadhwani'],['shuddh-kalyan','mohanakalyani'],['jaunpuri','jonpuri'],['vachaspati-h','m64']],
  kin:[['sohini','hamsanandi'],['bageshri','sriranjani'],['brindavani','brindavana-saranga'],['basant-mukhari','m14'],['ahir-bhairav','m16'],['puriya-dhanashri','m51'],['patdeep','m23'],['madhuvanti','m59'],['hindol','sunadavinodini'],['bhairavi-h','m8'],['jaunpuri','m20'],['khamaj','khamas'],['megh','madhyamavati'],['mahur','th-bilawal'],['chahargah','bhairav'],['homayun','m14'],['shur','th-bhairavi'],['afg','hin'],['nat-bhairav','m27'],['puriya-kalyan','m53'],['kedar','hamir-kalyani'],['yaman-kalyan','yamunakalyani'],['gunkali','saveri']],
  res:[['bhatiyali','jhinjhoti'],['bhatiyali','des'],['bhatiyali','bhairavi-h'],['bhatiyali','bhupali'],['bhatiyali','khamaj'],['bhatiyali','kafi'],['bhatiyali','bhimpalasi'],['bhatiyali','patdeep'],['bhatiyali','kashauli'],['bhatiyali','murshidi'],['bhatiyali','bhadu'],['bhatiyali','baul'],
-   ['baul','bihag'],['baul','khamaj'],['baul','bhairavi-h'],['baul','alhaiya-bilawal'],['baul','bhimpalasi'],['baul','kirtan'],
+   ['baul','bihag'],['baul','khamaj'],['baul','bhairavi-h'],['baul','alhaiya-bilawal'],['baul','kirtan'],
    ['jhumur','khamaj'],['kirtan','miyan-ki-todi'],['kirtan','kamod'],['kirtan','shree'],['jhinjhit-folk','jhinjhoti'],['b-revived','basant-mukhari']],
  trap:[['miyan-ki-todi','m8'],['bhairavi-h','bhairavi-c'],['hindol','hindolam'],['shree','sri'],['darbari','kanada-c']],
 };
@@ -900,27 +900,27 @@ const fcLabel = u => { const h = new URL(u).hostname.replace(/^www\./,'');
 Object.entries(FC).forEach(([id,u])=>{ const d = N.find(x=>x.id===id); if(d) d.cite = [...(d.cite||[]), {t:fcLabel(u), u}]; });
 
 // ---------- mood (rasa) and history notes ----------
-const RHSRC = {"mohanam": "Mohanam", "khamas": "Khamas (raga)", "hindolam": "Hindolam", "bhairavi-c": "Bhairavi (Carnatic)", "shuddha-saveri": "Shuddha Saveri", "hamsadhwani-c": "Hamsadhvani", "madhyamavati": "Madhyamavati", "abheri": "Abheri", "sriranjani": "Shree ranjani", "abhogi-c": "Abhogi", "shivaranjani-c": "Shivaranjani", "shuddha-dhanyasi": "Udayaravichandrika", "hamsanandi": "Hamsanandi", "sunadavinodini": "Sunadavinodini", "bhupalam": "Bhupalam", "revagupti": "Revagupti", "saveri": "Saveri", "malahari": "Malahari", "kambhoji": "Kambhoji", "arabhi": "Arabhi", "bilahari": "Bilahari", "kanada-c": "Kanada", "kapi": "Kapi (raga)", "yamunakalyani": "Yamunakalyani", "mohanakalyani": "Mohanakalyani", "m8": "Hanumatodi", "m14": "Vakulabharanam", "m15": "Mayamalavagowla", "m16": "Chakravakam (raga)", "m20": "Natabhairavi", "m21": "Keeravani", "m22": "Kharaharapriya", "m23": "Gourimanohari", "m26": "Charukesi", "m28": "Harikambhoji", "m29": "Sankarabharanam (raga)", "m45": "Shubhapantuvarali", "m51": "Kamavardhani", "m53": "Gamanashrama", "m59": "Dharmavati", "m64": "Vachaspati (raga)", "m10": "Natakapriya", "m27": "Sarasangi", "m56": "Shanmukhapriya", "m57": "Simhendramadhyamam", "m58": "Hemavati (raga)", "m63": "Latangi", "m65": "Kalyani (raga)", "alhaiya-bilawal": "Alhaiya Bilaval", "bihag": "Bihag", "durga": "Durga (raga)", "hamsadhwani-h": "Hamsadhvani", "yaman": "Yaman (raga)", "bhupali": "Bhoopali", "hindol": "Hindol", "kedar": "Kedar (raga)", "khamaj": "Khamaj", "tilang": "Tilang", "rageshree": "Rageshree", "jhinjhoti": "Jhinjhoti", "kafi": "Kafi (raga)", "bageshri": "Bageshri", "bhimpalasi": "Bhimpalasi", "miyan-malhar": "Malhar", "brindavani": "Brindavani Sarang", "megh": "Megh (raga)", "abhogi-h": "Abhogi", "patdeep": "Patdeep", "dhani": "Dhani (raga)", "shivaranjani-h": "Shivaranjani", "asavari": "Asavari", "jaunpuri": "Jaunpuri (raga)", "darbari": "Darbari Kanada", "bhairavi-h": "Bhairavi (Hindustani)", "malkauns": "Malkauns", "bilaskhani": "Bilaskhani Todi", "bhairav": "Bhairav (raga)", "ahir-bhairav": "Ahir Bhairav", "gunkali": "Gunakri", "poorvi": "Purvi", "basant": "Basant (raga)", "marwa": "Marva (raga)", "puriya": "Puriya", "sohini": "Sohni", "lalit": "Lalit (raga)", "miyan-ki-todi": "Todi (raga)", "gurjari": "Gurjari (raga)", "multani": "Multani (raga)", "madhuvanti": "Madhuvanti", "bhinna-shadja": "Bhinna Shadja", "yaman-kalyan": "Yaman Kalyan", "hameer": "Hameer", "jaijaiwanti": "Jaijaivanti", "kalavati": "Kalavati", "jog": "Jog (raga)", "bahar": "Bahar (raga)", "bhupal-todi": "Bhupal Todi", "komal-asavari": "Komal Rishabh Asavari", "jogiya": "Jogiya (raga)", "ramkali": "Ramkali", "bairagi": "Bairagi (raga)", "nat-bhairav": "Nat Bhairav", "chandrakauns": "Chandrakauns", "vachaspati-h": "Vachaspati (raga)", "kirwani": "Kirwani"};
+const RHSRC = {"mohanam": "Mohanam", "khamas": "Khamas (raga)", "hindolam": "Hindolam", "bhairavi-c": "Bhairavi (Carnatic)", "shuddha-saveri": "Shuddha Saveri", "hamsadhwani-c": "Hamsadhvani", "madhyamavati": "Madhyamavati", "abheri": "Abheri", "sriranjani": "Shree ranjani", "abhogi-c": "Abhogi", "shivaranjani-c": "Shivaranjani", "shuddha-dhanyasi": "Udayaravichandrika", "hamsanandi": "Hamsanandi", "sunadavinodini": "Sunadavinodini", "bhupalam": "Bhupalam", "revagupti": "Revagupti", "saveri": "Saveri", "malahari": "Malahari", "kambhoji": "Kambhoji", "arabhi": "Arabhi", "bilahari": "Bilahari", "kapi": "Kapi (raga)", "yamunakalyani": "Yamunakalyani", "mohanakalyani": "Mohanakalyani", "m8": "Hanumatodi", "m14": "Vakulabharanam", "m15": "Mayamalavagowla", "m16": "Chakravakam (raga)", "m20": "Natabhairavi", "m21": "Keeravani", "m22": "Kharaharapriya", "m23": "Gourimanohari", "m26": "Charukesi", "m28": "Harikambhoji", "m29": "Sankarabharanam (raga)", "m45": "Shubhapantuvarali", "m51": "Kamavardhani", "m53": "Gamanashrama", "m59": "Dharmavati", "m64": "Vachaspati (raga)", "m10": "Natakapriya", "m27": "Sarasangi", "m56": "Shanmukhapriya", "m57": "Simhendramadhyamam", "m58": "Hemavati (raga)", "m63": "Latangi", "m65": "Kalyani (raga)", "alhaiya-bilawal": "Alhaiya Bilaval", "bihag": "Bihag", "durga": "Durga (raga)", "hamsadhwani-h": "Hamsadhvani", "yaman": "Yaman (raga)", "bhupali": "Bhoopali", "hindol": "Hindol", "kedar": "Kedar (raga)", "khamaj": "Khamaj", "tilang": "Tilang", "rageshree": "Rageshree", "jhinjhoti": "Jhinjhoti", "kafi": "Kafi (raga)", "bageshri": "Bageshri", "bhimpalasi": "Bhimpalasi", "miyan-malhar": "Malhar", "brindavani": "Brindavani Sarang", "megh": "Megh (raga)", "abhogi-h": "Abhogi", "patdeep": "Patdeep", "dhani": "Dhani (raga)", "shivaranjani-h": "Shivaranjani", "asavari": "Asavari", "jaunpuri": "Jaunpuri (raga)", "darbari": "Darbari Kanada", "bhairavi-h": "Bhairavi (Hindustani)", "malkauns": "Malkauns", "bilaskhani": "Bilaskhani Todi", "bhairav": "Bhairav (raga)", "ahir-bhairav": "Ahir Bhairav", "gunkali": "Gunakri", "poorvi": "Purvi", "basant": "Basant (raga)", "marwa": "Marva (raga)", "puriya": "Puriya", "sohini": "Sohni", "lalit": "Lalit (raga)", "miyan-ki-todi": "Todi (raga)", "gurjari": "Gurjari (raga)", "multani": "Multani (raga)", "madhuvanti": "Madhuvanti", "bhinna-shadja": "Bhinna Shadja", "yaman-kalyan": "Yaman Kalyan", "hameer": "Hameer", "jaijaiwanti": "Jaijaivanti", "kalavati": "Kalavati", "jog": "Jog (raga)", "bahar": "Bahar (raga)", "bhupal-todi": "Bhupal Todi", "komal-asavari": "Komal Rishabh Asavari", "jogiya": "Jogiya (raga)", "ramkali": "Ramkali", "bairagi": "Bairagi (raga)", "nat-bhairav": "Nat Bhairav", "chandrakauns": "Chandrakauns", "vachaspati-h": "Vachaspati (raga)", "kirwani": "Kirwani"};
 // Short paraphrases of each raga's English Wikipedia article (CC BY-SA); the article is added to the raga's sources.
 // m = mood / rasa, h = history. Legends are labelled as legends.
 const RH = {
- 'yaman':{m:"Soothing and auspicious. It often opens an evening concert, and is usually the first raga a Hindustani student learns.",h:"The name Iman appears in Locana's Raga-tarangini (late 14th–15th century). By the late 1500s Kalyan was very popular; Venkatamakhin (1620) wrote that it was a favourite of the Arabs, and Pundarika Vitthala counted Yaman among his 'Persian' ragas. Ragamala texts picture it as a lord in white on a lion throne."},
+ 'yaman':{m:"Soothing and auspicious. It often opens an evening concert, and is often one of the first ragas a Hindustani student learns.",h:"The name Iman appears in Locana's Raga-tarangini (late 14th–early 15th century). In the late 16th century Pundarika Vitthala listed Yaman among melodies received from outside, and wrote that 'Yaman is sung in Kalyan'; whether Yaman and Kalyan were then the same raga is debated. Ragamala texts picture it as a lord in white on a lion throne."},
  'bhupali':{m:"Devotional (bhakti) and peaceful (shanta).",h:"With Yaman and Bhairav, one of the first ragas students learn."},
  'hindol':{m:"A spring raga, sung in the first part of the day (after Pandit Jasraj).",h:"An old raga. In the ragamala system Hindol is one of the six male ragas, with five raginis."},
- 'kedar':{m:"Linked with Shiva, after whom it is named; older writers counted it a ragini of Deepak.",h:"Legend says Krishna played it on his flute and enchanted Gokul."},
- 'khamaj':{m:"Light and romantic: the home of many thumris, tappas and ghazals."},
+ 'kedar':{m:"Linked with Shiva, after whom it is named; sometimes described as a ragini of Deepak.",h:"Legend says Krishna played it on his flute and enchanted Gokul."},
+ 'khamaj':{m:"Light: the home of many thumris, tappas and ghazals."},
  'rageshree':{m:"A light romantic mood."},
  'jhinjhoti':{m:"Light and playful; suited to instrumental music."},
  'kafi':{h:"Bhatkhande traced its name to Locana's Raga-tarangini (Mithila, around the 15th century). It heads its own thaat."},
  'bageshri':{m:"The longing of waiting to be reunited with a lover. A midnight raga."},
  'bhimpalasi':{m:"Serene and solemn, with undertones of longing (viraha). Bhatkhande called its free use of Ma deep and serious (gambhir).",h:"A modern form of the old Dhanashri family of ragas."},
- 'miyan-malhar':{m:"The monsoon: dark clouds, thunder, rain, peacocks, and the longing of lovers kept apart by the rains (viraha).",h:"First recorded as Mallari in Sharngadeva's Sangita Ratnakara (13th century), though its identity has changed over time. The Miyan ki Malhar form is credited to Tansen. Legend says Malhar can bring rain."},
+ 'miyan-malhar':{m:"The monsoon: dark clouds, thunder, rain, peacocks, and the longing of lovers kept apart by the rains (viraha).",h:"First recorded as Mallari in Sharngadeva's Sangita Ratnakara (13th century), though its identity has changed over time. Later tradition credits the Miyan ki Malhar form to Tansen, though 16th-century sources do not. Legend says Malhar can bring rain."},
  'brindavani':{m:"Love (shringara) and valour (vira). A midday raga of the summer."},
  'megh':{m:"Grave (gambhir); a raga of the monsoon and of late night.",h:"Megh means cloud. A very old raga; legend links it to Krishna lifting Govardhan hill. Merged with Malhar it became Megh Malhar. In the ragamala system Megh is one of the six male ragas."},
  'dhani':{m:"Sprightly, and often heard in popular music."},
  'asavari':{h:"Before Bhatkhande, Asavari used komal Re. He moved it to shuddh Re; the older form lives on as Komal Rishabh Asavari. Asavari is a ragini of Shri in the ragamala system."},
  'komal-asavari':{h:"Believed to be the original form of Asavari."},
- 'jaunpuri':{h:"Traditionally credited to Sultan Hussain Shah Sharqi of Jaunpur (15th century), after whose city it is named."},
+ 'jaunpuri':{h:"Traditionally credited to Sultan Hussain Shah Sharqi of Jaunpur (15th century); the name probably refers to Jaunpur."},
  'darbari':{h:"Believed to have been brought into Hindustani music by Tansen at Akbar's court in the 16th century; darbari means 'of the court'."},
  'malkauns':{m:"Serious and meditative, developed mostly in the low octave at a slow tempo.",h:"The name is read as Mal + Kaushik, 'he who wears serpents as garlands' (Shiva), though the Malav-Kaushik of the old texts does not seem to be today's raga. Legend says Parvati made it to calm Shiva's rage. Malkauns is one of the six male ragas of the ragamala system."},
  'bilaskhani':{h:"Legend says Tansen's son Bilas Khan made it while grieving his father: trying to sing Todi, he mixed up the notes, and Tansen's body moved a hand in approval."},
@@ -931,7 +931,7 @@ const RH = {
  'marwa':{m:"Longing and unease at sunset. Joep Bor calls it heroic; others hear it as quiet and contemplative.",h:"Forerunners called Maru or Maruva appear with various scales from the 16th century. It may descend from the old raga Malava."},
  'sohini':{m:"Longing and passive sensuousness. A small raga, with little room for long elaboration."},
  'lalit':{m:"Serene and devotional; a raga of dawn."},
- 'miyan-ki-todi':{h:"Gives its name to the Todi thaat. Todi is a favourite subject of ragamala paintings, and a ragini of Deepak in the ragamala system."},
+ 'miyan-ki-todi':{h:"Gives its name to the Todi thaat. In ragamala paintings Todi is nearly always shown as a woman with a veena among deer in a forest; she is a ragini of Deepak."},
  'gurjari':{h:"Named after Gujarat. In South India the scale is called Shekharachandrika. Gujri is a ragini of Deepak in the ragamala system."},
  'multani':{h:"Inspired the newer raga Madhuvanti."},
  'madhuvanti':{m:"Gentle, romantic love (shringara). Madhu means honey.",h:"A newer raga, inspired by Multani."},
@@ -939,41 +939,41 @@ const RH = {
  'kalavati':{h:"A modern pentatonic raga."},
  'bahar':{m:"Spring and love (shringara). Sung at midnight."},
  'jogiya':{m:"A raga of dawn (brahma muhurt).",h:"Named after the jogi, a wandering yogi."},
- 'ramkali':{m:"Soothing; traditionally themed on the gentle words a husband says to win back a displeased wife."},
+ 'ramkali':{m:"Soothing; it can be themed on the soothing words a man says to please a displeased wife."},
  'nat-bhairav':{m:"Heroic exuberance with a touch of pathos.",h:"A blend of Nat (lower half) and Bhairav (upper half)."},
  'kirwani':{h:"Borrowed fairly recently from the Carnatic raga Keeravani. It is close to an old version of Pilu."},
  'durga':{m:"Romantic love (shringara). Sung late in the evening."},
  'alhaiya-bilawal':{h:"In the 17th century Alhaiya and Bilawal may have been separate ragas. Bilawal is a ragini of Bhairav in the ragamala system."},
- 'shree':{h:"Shri is one of the six male ragas of the ragamala system, with six raginis."},
+ 'shree':{h:"In Kshemakarna’s ragamala scheme (1570), Shri is one of six male ragas, and the only one given six raginis."},
  'khamas':{m:"Romantic love (shringara); well suited to javalis."},
  'bhairavi-c':{h:"One of the ancient ragas, said to have been sung some 1,500 years ago."},
  'hamsadhwani-c':{h:"Created by Ramaswami Dikshitar, father of Muthuswami Dikshitar, and later borrowed into Hindustani music."},
  'hamsadhwani-h':{h:"Created by the Carnatic composer Ramaswami Dikshitar and later borrowed into Hindustani music."},
- 'madhyamavati':{m:"Very auspicious: Carnatic concerts traditionally end with a song or mangalam in it."},
+ 'madhyamavati':{m:"Very auspicious: Carnatic concerts traditionally end with a song in it, or with the close of the last song sung in it."},
  'sunadavinodini':{h:"Introduced by the composer Mysore Vasudevachar."},
  'bhupalam':{m:"Auspicious; a morning raga, also used for chanting slokas.",h:"In ancient Tamil music the scale is Puranirmai pann, and some Thevarams are set to it."},
  'revagupti':{m:"A morning raga."},
  'saveri':{m:"Compassion (karuna)."},
  'malahari':{m:"Calm; a morning raga associated with the rainy season.",h:"Students learn their first geethams in it, many by Purandara Dasa, straight after the Mayamalavagowla exercises."},
  'kambhoji':{h:"Said to have existed since the 7th century."},
- 'arabhi':{h:"Dates back to around the 7th century; in ancient Tamil music it was called Pazhanthakkam."},
+ 'arabhi':{h:"Said to date back to around the 7th century; in ancient Tamil music it was called Pazhanthakkam."},
  'kapi':{m:"Devotion, pathos and sadness; usually sung at slow and medium speeds."},
  'yamunakalyani':{m:"Devotion, love, grandeur and peace (bhakti, shringara, gambhira and shanta rasas)."},
  'mohanam':{h:"One of the most common pentatonic scales in the world. The ancient Tamil Mullaippann had the same notes."},
  'm8':{m:"Complex and demanding; a concert favourite.",h:"Called Janatodi in the Muthuswami Dikshitar school."},
- 'm15':{m:"Peace (shanta) and pathos; auspicious, and suited to dawn.",h:"Originally Malavagowla; 'Maya' was added after the 72-mela scheme. Every Carnatic student begins with exercises in it."},
+ 'm15':{m:"Peace (shanta) and pathos; auspicious, and suited to dawn.",h:"Originally Malavagowla; 'Maya' was added after the 72-mela scheme. Carnatic students usually begin with exercises in it."},
  'm16':{m:"Devotion, sympathy and compassion."},
  'm20':{m:"Grandeur and devotion."},
- 'm22':{m:"Pathos (karuna).",h:"Probably once called Harapriya, 'dear to Shiva', and renamed to fit the katapayadi numbering. Legend ties it to the hymn with which Ravana calmed Shiva."},
+ 'm22':{m:"Pathos (karuna).",h:"Possibly once called Harapriya, 'dear to Shiva', and renamed to fit the katapayadi numbering. Legend ties it to the hymn with which Ravana calmed Shiva."},
  'm26':{m:"Poignant; much used in devotional music."},
- 'm28':{h:"Descends from Mullaippann, a pentatonic scale used by the ancient Tamils."},
+ 'm28':{h:"Corresponds to the ancient Tamil Sempaalai pann, a seven-note development of the pentatonic Mullaippann."},
  'm29':{h:"Praised as a 'sarva gamaka manika rakti raga' for its wealth of ornaments."},
  'm45':{m:"Sad in tone; often used for sad songs."},
  'm51':{h:"A favourite for opening concerts. The Dikshitar school calls it Kashiramakriya."},
  'm56':{m:"Many compositions on Murugan and Shiva are set in it."},
  'm58':{m:"A favourite of nadaswaram players."},
  'm59':{h:"Brought into Hindustani vocal music by Pandit Samaresh Chowdhury, a disciple of Ravi Shankar."},
- 'm65':{h:"The same raga as Hindustani Yaman. Venkatamakhin (1620) wrote that Kalyan was a favourite of the Arabs."},
+ 'm65':{h:"Its Hindustani counterpart is Yaman (Kalyan), with the same scale. Venkatamakhin wrote that Kalyan was a favourite of the Arabs."},
 };
 Object.entries(RH).forEach(([id,o])=>{ const d = N.find(x=>x.id===id); if(!d) return; d.mood = o.m||null; d.hist = o.h||null;
   const t = RHSRC[id]; if(t){ const u = 'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_')); if(!(d.cite||[]).some(c=>c.u===u)) d.cite = [...(d.cite||[]), {t:'Wikipedia: '+t, u}]; } });
@@ -981,7 +981,7 @@ N.forEach(d=>{ if(d.hist && /ragamala/i.test(d.hist)){ const u = 'https://en.wik
 
 // Vadi (most important note), samvadi (second) and pakad (key phrases) for Hindustani ragas.
 // t:<slug> = tanarang.com raga page (vadi/samvadi and its "Mukhya-Ang" phrases); w:<title> = Wikipedia infobox.
-const VSP = {"alhaiya-bilawal":["D","G","G R G P, D n D P, m G R, G P D N S'","t:alhaiya"],"bihag":["G","N",".N S G, G m G, P M P G m G, P M G m G R S","t:bihag"],"durga":["m","S","m P D, m R .D S, R R P","t:durga"],"deshkar":["D","G","S R G P D, D G P, S' D, P D G P, G R S, .D S","t:deshkar"],"hamsadhwani-h":["S","P","G P N S' N P G","t:hans-dhwani|w:Hamsadhvani"],"yaman":["G","N",".N R G, .N R M G, M P, M D P N D P M R G R, .N R .D .N S","t:yaman"],"bhupali":["G","D","G R G, P G, D P, S' D P G, P G R G, G R S","t:bhoopali"],"shuddh-kalyan":["G","D","G R G, R S, .N .D .P, G R S, G R G, P R S","t:shuddha-kalyan"],"hindol":["D","G","D D N M D S', D M G, S .D .D S","t:hindol"],"kedar":["m","S","S m, m P, M P D P m, S R S, M P D P M, P S', S' R' S' S' D D P","t:kedar"],"khamaj":["G","N","G m P D, G m G, P S' N S', n D p, m P m G, R S","t:khamaj"],"des":["R","P","D S m G R, G .N s S, R m P N, S' R' n D P","t:des"],"tilang":["G","N","G m P n P m G, n P G m G","t:tilang"],"rageshree":["G","n",".n .D .n S, G m R S, G m D n D m, G m R S","t:rageshree"],"jhinjhoti":["G","n",".D S R m G, R G S R .n .D .P .D S, .P .D S R G m G, m G R S, R .n .D S","t:jhinjhoti"],"kafi":["P","S","g R, m P, m P D P, D n S', n D P, S R m P, D m P g R","t:kafi"],"bageshri":["m","S",".n S m, S g m, g R S, .n .D, m D n D, m g R S","t:bageshree"],"bhimpalasi":["m","S",".n S g m P, n D P, S', n D P, m g R S","t:bheempalasi"],"miyan-malhar":["P","S","S R, R P, g g m R S, .n D .N .N S","t:malhar"],"brindavani":["R","P","R m, P R, m R .N S, m P n P m R .N S","t:vrindavani-sarang"],"madhmad":["R","P",".n S R, m R, P m R, n P m R, P m R S","t:madhumad-sarang"],"megh":["m","S",".n S R P m R, m P m R, m P, P m n P m R, R R P m R R S .n S","t:megh"],"abhogi-h":["m","S","S R .D S, R g m, g m R S","t:abhogi"],"patdeep":["P","S","g m P N S' D P, m g m P N N N S', D P m g m P, P g m, g R S .N .N S","t:patdeep"],"shivaranjani-h":["P","S","R g P, D P g R, g S R D S","t:shivranjani"],"jaunpuri":["d","g","R m P , d m P S', R' n d P, m P n d P, d m P g R m P","t:jaunpuri"],"darbari":["R","P","S R g (R)g, m P d (P)d n P, n m P S', S' (n)d n P m P (m)g m R S, .d .n S","t:darbari_kanada"],"bhairavi-h":["m","S","g S r S, g m P, d m d n S', r' S' d P g m r S","t:bhairavi"],"malkauns":["m","S",".d .n S g m, g m n d m, d n S', g' S' n d","t:malkauns"],"bilaskhani":["d","g","S r .n .d S, S r g, r g P, P d n d, d m g r, g r S","t:bilaskhani-todi"],"bhairav":["d","r","r r S, d d P, G m d d P, G m r r S, .N S","t:bhairav"],"ahir-bhairav":["m","S","G m P, D n D, P D P, S' n D, n D P m G m, G m P m r r S, .n .D .n r r S","t:aheer-bhairav"],"gunkali":["d","r","S r m P d, P d m r, r S .d S, m P d d S', d P d m, P m r S","t:gunkali"],"basant-mukhari":["P","S","S r G, G m, P m, P d n d P m, P m G m, G r, r S, .n .d .n S r, r G m, G r S, G m r S","t:basant-mukhari"],"poorvi":["G","N","S r G, M G m G, M d P, N d P, G M P, M G m G r S","t:purvi"],"puriya-dhanashri":["P","S",".N r G M P, P M G M r G, M d P, M d N S', N r', N d P, P d P P M G M r G, r S","t:puriya-dhanashri"],"shree":["r","P","S .N r, r r P, M Pd M G r G r S, M P N S' r', r' N d P, M d M G r, G r S","t:shriraag"],"basant":["S'","P","M d r' S', N S' r' N d P, G M d N M G, M d G M G, M G M G r S","t:basant"],"marwa":["r","D","S, .N .D S .N r, r G M D, D M G r, .N .D r S","t:marwa"],"puriya":["G","N","N r G, G M D G M G, N M G, G M G r S, .N .M .D S, .N r G r S","t:puriya","Tanarang prints shuddh Re in the first phrase; shown here as komal Re, as in the rest of its entry."],"sohini":["D","G","M D N S' r' S', N D N D, S' r' S' r' N S' N D G M G","t:sohani"],"lalit":["m","S",".N r G m M m G r S, G M d N d M m, r' N d M m, G m M m, G, M G r S","t:lalit"],"miyan-ki-todi":["d","g",".d, .N S r g, M r g, r S","t:todi"],"gurjari":["d","r","S r .N .d S, r g M d, M d N d, N d M g r, g r S","t:gurjari-todi"],"multani":["P","S",".N S, M g, M g P, M g M g r S","t:multani"],"madhuvanti":["P","S",".N S M g M P, M g S R S","t:madhuvanti"],"hameer":["D","G","P, G m N D, D P, G m P G m R S","t:hameer"],"kamod":["P","R","S (m)R R P, G m P G m R S, S' R' S', D D P, m R P, D M P, G m R S","t:kamod"],"maru-bihag":["P","S","M G, M G R S, S .N S, m G P, M G M G R S","t:maru-bihag"],"jaijaiwanti":["R","P",".D.n R, R g R S, .N S, R m P N, n D P","t:jaijaivanti"],"kalavati":["P","S","S G P D, P D n D, D P, G P D S n, D n S, n P, D G, P G S, n D S","t:kalawati"],"jog":["m","S","G m P n P, P n P m G m, G m g S","t:jog"],"bahar":["m","S","S m, P m g m, n P m, m n D N S', n P m, P m, g m R S","t:bahaar"],"bhupal-todi":["d","g","S .d S r g, d P g r g r S","t:bhupal-todi"],"komal-asavari":["d","r","m P d S', r' n d m g r, g r S","t:komal-rishabh-asawari"],"jogiya":["m","S","r m m, m P d, P d N d P, P d m r S","t:jogiya"],"ramkali":["P","S","M P d n d P, M P G m r S","t:ramkali"],"bairagi":["m","S","m P n P m r, r P m r S, .n S r S","t:bairagi"],"nat-bhairav":["m","S","R G m d P, m G R, G m R S .N .d S","t:nut-bhairav"],"puriya-kalyan":["S","P",".N r G M P M r G r S, M D P, M D N S'","t:puriya-kalyan"],"chandrakauns":["m","S","S g m g S .N, .N S, g m d N S', N d S', N d m g m g S .N S","t:chandra-kauns"],"madhukauns":["P","S","S g M, P M g M P, M P n S', S' n P M, g M g S","t:madhukauns"],"vachaspati-h":[null,null,".n S G M, P D P, M G R S, R .n S, M G R S","t:vachaspati"],"kirwani":["P","S","P d S', S' N S' R' g' R' S' N d P, d P m P, P m g R, g m, g R S .N .d .N R S","t:keerwani"],"charukeshi":["S","m",".d .n S R G m G R, R G m d P, R G m R S","t:charukeshi"],"saraswati-h":["P","R","R M P D n D, P M D P, M R M P, D S' n D","t:saraswati"],"asavari":["d","g","m P d m P g R S","w:Asavari"]};
+const VSP = {"alhaiya-bilawal":["D","G","G R G P, D n D P, m G R, G P D N S'","t:alhaiya"],"bihag":["G","N",".N S G, G m G, P M P G m G, P M G m G R S","t:bihag"],"durga":["m","S","m P D, m R .D S, R R P","t:durga"],"deshkar":["D","G","S R G P D, D G P, S' D, P D G P, G R S, .D S","t:deshkar"],"hamsadhwani-h":["S","P","G P N S' N P G","t:hans-dhwani|w:Hamsadhvani"],"yaman":["G","N",".N R G, .N R M G, M P, M D P N D P M R G R, .N R .D .N S","t:yaman"],"bhupali":["G","D","G R G, P G, D P, S' D P G, P G R G, G R S","t:bhoopali"],"shuddh-kalyan":["G","D","G R G, R S, .N .D .P, G R S, G R G, P R S","t:shuddha-kalyan"],"hindol":["D","G","D D N M D S', D M G, S .D .D S","t:hindol"],"kedar":["m","S","S m, m P, M P D P m, S R S, M P D P M, P S', S' R' S' S' D D P","t:kedar"],"khamaj":["G","N","G m P D, G m G, P S' N S', n D P, m P m G, R S","t:khamaj"],"des":["R","P","D S m G R, G .N S, R m P N, S' R' n D P","t:des"],"tilang":["G","N","G m P n P m G, n P G m G","t:tilang"],"rageshree":["G","n",".n .D .n S, G m R S, G m D n D m, G m R S","t:rageshree"],"jhinjhoti":["G","n",".D S R m G, R G S R .n .D .P .D S, .P .D S R G m G, m G R S, R .n .D S","t:jhinjhoti"],"kafi":["P","S","g R, m P, m P D P, D n S', n D P, S R m P, D m P g R","t:kafi"],"bageshri":["m","S",".n S m, S g m, g R S, .n .D, m D n D, m g R S","t:bageshree"],"bhimpalasi":["m","S",".n S g m P, n D P, S', n D P, m g R S","t:bheempalasi"],"miyan-malhar":["P","S","S R, R P, g g m R S, .n D .N .N S","t:malhar"],"brindavani":["R","P","R m, P R, m R .N S, m P n P m R .N S","t:vrindavani-sarang"],"madhmad":["R","P",".n S R, m R, P m R, n P m R, P m R S","t:madhumad-sarang"],"megh":["m","S",".n S R P m R, m P m R, m P, P m n P m R, R R P m R R S .n S","t:megh"],"abhogi-h":["m","S","S R .D S, R g m, g m R S","t:abhogi"],"patdeep":["P","S","g m P N S' D P, m g m P N N N S', D P m g m P, P g m, g R S .N .N S","t:patdeep"],"shivaranjani-h":["P","S","R g P, D P g R, g S R D S","t:shivranjani"],"jaunpuri":["d","g","R m P, d m P S', R' n d P, m P n d P, d m P g R m P","t:jaunpuri"],"darbari":["R","P","S R g (R)g, m P d (P)d n P, n m P S', S' (n)d n P m P (m)g m R S, .d .n S","t:darbari_kanada"],"bhairavi-h":["m","S","g S r S, g m P, d m d n S', r' S' d P g m r S","t:bhairavi"],"malkauns":["m","S",".d .n S g m, g m n d m, d n S', g' S' n d","t:malkauns"],"bilaskhani":["d","g","S r .n .d S, S r g, r g P, P d n d, d m g r, g r S","t:bilaskhani-todi"],"bhairav":["d","r","r r S, d d P, G m d d P, G m r r S, .N S","t:bhairav"],"ahir-bhairav":["m","S","G m P, D n D, P D P, S' n D, n D P m G m, G m P m r r S, .n .D .n r r S","t:aheer-bhairav"],"gunkali":["d","r","S r m P d, P d m r, r S .d S, m P d d S', d P d m, P m r S","t:gunkali"],"basant-mukhari":["P","S","S r G, G m, P m, P d n d P m, P m G m, G r, r S, .n .d .n S r, r G m, G r S, G m r S","t:basant-mukhari"],"poorvi":["G","N","S r G, M G m G, M d P, N d P, G M P, M G m G r S","t:purvi"],"puriya-dhanashri":["P","S",".N r G M P, P M G M r G, M d P, M d N S', N r', N d P, P d P P M G M r G, r S","t:puriya-dhanashri"],"shree":["r","P","S .N r, r r P, M P d M G r G r S, M P N S' r', r' N d P, M d M G r, G r S","t:shriraag"],"basant":["S'","P","M d r' S', N S' r' N d P, G M d N M G, M d G M G, M G M G r S","t:basant"],"marwa":["r","D","S, .N .D S .N r, r G M D, D M G r, .N .D r S","t:marwa"],"puriya":["G","N","N r G, G M D G M G, N M G, G M G r S, .N .M .D S, .N r G r S","t:puriya","Tanarang prints shuddh Re in the first phrase; shown here as komal Re, as in the rest of its entry."],"sohini":["D","G","M D N S' r' S', N D N D, S' r' S' r' N S' N D G M G","t:sohani"],"lalit":["m","S",".N r G m M m G r S, G M d N d M m, r' N d M m, G m M m, G, M G r S","t:lalit"],"miyan-ki-todi":["d","g",".d, .N S r g, M r g, r S","t:todi"],"gurjari":["d","r","S r .N .d S, r g M d, M d N d, N d M g r, g r S","t:gurjari-todi"],"multani":["P","S",".N S, M g, M g P, M g M g r S","t:multani"],"madhuvanti":["P","S",".N S M g M P, M g S R S","t:madhuvanti"],"hameer":["D","G","P, G m N D, D P, G m P G m R S","t:hameer"],"kamod":["P","R","S (m)R R P, G m P G m R S, S' R' S', D D P, m R P, D M P, G m R S","t:kamod"],"maru-bihag":["P","S","M G, M G R S, S .N S, m G P, M G M G R S","t:maru-bihag"],"jaijaiwanti":["R","P",".D .n R, R g R S, .N S, R m P N, n D P","t:jaijaivanti"],"kalavati":["P","S","S G P D, P D n D, D P, G P D S n, D n S, n P, D G, P G S, n D S","t:kalawati"],"jog":["m","S","G m P n P, P n P m G m, G m g S","t:jog"],"bahar":["m","S","S m, P m g m, n P m, m n D N S', n P m, P m, g m R S","t:bahaar"],"bhupal-todi":["d","g","S .d S r g, d P g r g r S","t:bhupal-todi"],"komal-asavari":["d","r","m P d S', r' n d m g r, g r S","t:komal-rishabh-asawari"],"jogiya":["m","S","r m m, m P d, P d N d P, P d m r S","t:jogiya"],"ramkali":["P","S","M P d n d P, M P G m r S","t:ramkali"],"bairagi":["m","S","m P n P m r, r P m r S, .n S r S","t:bairagi"],"nat-bhairav":["m","S","R G m d P, m G R, G m R S .N .d S","t:nut-bhairav"],"puriya-kalyan":["S","P",".N r G M P M r G r S, M D P, M D N S'","t:puriya-kalyan"],"chandrakauns":["m","S","S g m g S .N, .N S, g m d N S', N d S', N d m g m g S .N S","t:chandra-kauns"],"madhukauns":["P","S","S g M, P M g M P, M P n S', S' n P M, g M g S","t:madhukauns"],"vachaspati-h":[null,null,".n S G M, P D P, M G R S, R .n S, M G R S","t:vachaspati"],"kirwani":["P","S","P d S', S' N S' R' g' R' S' N d P, d P m P, P m g R, g m, g R S .N .d .N R S","t:keerwani"],"charukeshi":["S","m",".d .n S R G m G R, R G m d P, R G m R S","t:charukeshi"],"saraswati-h":["P","R","R M P D n D, P M D P, M R M P, D S' n D","t:saraswati"],"asavari":["d","g","m P d m P g R S","w:Asavari"]};
 Object.entries(VSP).forEach(([id,[v,sv,pk,src,pkn]])=>{ const d = N.find(x=>x.id===id); if(!d) return;
   Object.assign(d,{vadi:v||null,samvadi:sv||null,pakad:pk||null,pakadNote:pkn||null});
   src.split('|').forEach(x=>{ const [k,ref] = [x.slice(0,1), x.slice(2)];
@@ -995,10 +995,10 @@ Object.entries(VSP).forEach(([id,[v,sv,pk,src,pkn]])=>{ const d = N.find(x=>x.id
 const X = (id,n,t,p,notes,txt,o={}) => add(Object.assign({id,n,p,k:'raga',t,notes: typeof notes==='string' ? ns(notes) : notes,txt},o));
 const L = (type,a,b) => LINKS[type].push([a,b]);
 const SRC = {
- gs1:{t:'Gurnam Singh, Sri Guru Granth Sahib and Hymns of the Human Spirit (2009), archive.org',u:'https://archive.org/details/SikhMusicology'},
+ gs1:{t:'Gurnam Singh, Sikh Musicology: Sri Guru Granth Sahib and Hymns of the Human Spirit (Kanishka, 2009), archive.org',u:'https://archive.org/details/SikhMusicology'},
  gs2:{t:'Wikipedia: Sikh music',u:'https://en.wikipedia.org/wiki/Sikh_music'},
  gs3:{t:'AllAboutSikhs: Ragas in Sri Guru Granth Sahib',u:'https://www.allaboutsikhs.com/ragas-in-sri-guru-granth-sahib'},
- gs4:{t:'Wikipedia: Asa (raga), Guru Granth Sahib raga box',u:'https://en.wikipedia.org/wiki/Asa_(raga)'},
+ gs4:{t:'Wikipedia: Asa (raga)',u:'https://en.wikipedia.org/wiki/Asa_(raga)'},
  om:{t:'Wikipedia: Odissi music',u:'https://en.wikipedia.org/wiki/Odissi_music'},
  pani:{t:'Jiwan Pani, The Tradition of Odissi Music (Sahapedia)',u:'https://www.sahapedia.org/sites/default/files/2019-03/The%20Tradition%20of%20Odissi%20Music%20-%20Jiwan%20Pani.pdf'},
  inz:{t:'Indianetzone: Raagas of Odissi music (Lokanath Pala’s melas)',u:'https://www.indianetzone.com/51/raagas_odissi_music.htm'},
@@ -1010,21 +1010,29 @@ const SRC = {
  abl:{t:'Ableton: Arabic maqam guide',u:'https://tuning.ableton.com/arabic-maqam/maqam-guide'},
  wam:{t:'Wikipedia: Arabic maqam',u:'https://en.wikipedia.org/wiki/Arabic_maqam'},
  wtm:{t:'Wikipedia: Turkish makam',u:'https://en.wikipedia.org/wiki/Turkish_makam'},
- tdv:{t:'TDV İslâm Ansiklopedisi',u:'https://islamansiklopedisi.org.tr/huzzam'},
+ tdv:{t:'TDV İslâm Ansiklopedisi: Hüzzam',u:'https://islamansiklopedisi.org.tr/huzzam'},
  wmu:{t:'Wikipedia: Mugham',u:'https://en.wikipedia.org/wiki/Mugham'},
  haj:{t:'Uzeyir Hajibeyov, Principles of Azerbaijani Folk Music (Musigi Dunyasi)',u:'https://musbook.musigi-dunya.az/en/rules_sound.html'},
  wsm:{t:'Wikipedia: Shashmaqam',u:'https://en.wikipedia.org/wiki/Shashmaqam'},
+ wphd:{t:'Wikipedia: Phrygian dominant scale',u:'https://en.wikipedia.org/wiki/Phrygian_dominant_scale'},
+ wbay:{t:'Wikipedia: Bayati (maqam)',u:'https://en.wikipedia.org/wiki/Bayati_(maqam)'},
+ wsaba:{t:'Wikipedia: Saba (music)',u:'https://en.wikipedia.org/wiki/Saba_(music)'},
+ tdvn:{t:'TDV İslâm Ansiklopedisi: Nihâvend',u:'https://islamansiklopedisi.org.tr/nihavend'},
+ wkur:{t:'Wikipedia: Kürdi (makam)',u:'https://en.wikipedia.org/wiki/K%C3%BCrdi_(makam)'},
+ wrast:{t:'Wikipedia: Rast (mode)',u:'https://en.wikipedia.org/wiki/Rast_(mode)'},
+ wshur:{t:'Wikipedia: Shur (mugham)',u:'https://en.wikipedia.org/wiki/Shur_(mugham)'},
+ wseg:{t:'Wikipedia: Segah',u:'https://en.wikipedia.org/wiki/Segah'},
  lcsd:{t:'Hong Kong LCSD: Central Asian music exhibition',u:'https://www.lcsd.gov.hk/en/mo/activities/communityprogrammes/roving_exhibition_c-asia.html'},
  wuy:{t:'Wikipedia: Muqam',u:'https://en.wikipedia.org/wiki/Muqam'},
 };
 const cite = (...k) => ({cite: k.map(x=>SRC[x])});
-const PRAHAR = {'Dawn':'Dawn','First quarter of day':'Morning','Second quarter of day':'Midday','Third quarter of day':'Afternoon','Fourth quarter of day':'Sunset','First quarter of night':'Evening','Second quarter of night':'Night'};
+const PRAHAR = {'Dawn':'Dawn','First quarter of day':'Morning','Second quarter of day':'Late morning','Third quarter of day':'Afternoon','Fourth quarter of day':'Late afternoon','First quarter of night':'Evening','Second quarter of night':'Night'};
 
 // ---- Gurmat Sangeet ----
 add({id:'gur',n:'Gurmat Sangeet',p:'root',k:'trad',t:'gur',aka:['ਗੁਰਮਤਿ ਸੰਗੀਤ','Sikh music','Kirtan'],...cite('gs2','gs1','gs3'),
- txt:"The music of Sikh worship. The Guru Granth Sahib arranges most of its hymns by raga: 31 main ragas, from Sri first to Jaijawanti last, with hymns ordered by author inside each. There are also mixed forms (Gauri Purbi, Asa Kafi, Basant Hindol and others); sources count 52, 60 or 62 in all. Many sections carry a ‘ghar’ number, whose original meaning scholars still debate. Notes here follow Gurnam Singh’s book; several differ from the Hindustani raga of the same name, and some were hard to read in the scan."});
+ txt:"The music of Sikh worship. The Guru Granth Sahib arranges most of its hymns by raga: 31 main ragas, from Sri first to Jaijawanti last, with hymns ordered by form and then by author inside each. There are also mixed forms (Gauri Purbi, Asa Kafi, Basant Hindol and others); sources count 52, 60 or 62 in all. Many sections carry a ‘ghar’ number, whose original meaning scholars still debate. Notes here follow Gurnam Singh’s book; several differ from the Hindustani raga of the same name."});
 const GUR = [
- ['g-sri','Sri','ਸਿਰੀ','S r G M P d N',null,'S N d P M G r S','Dawn','First raga of the Guru Granth Sahib; AllAboutSikhs calls it a philosopher’s stone among ragas.',['Siri','Shree']],
+ ['g-sri','Sri','ਸਿਰੀ','S r G M P d N',null,'S N d P M G r S','Dawn','First raga of the Guru Granth Sahib; AllAboutSikhs calls it a philosopher’s stone among ragas. Gurnam Singh gives dawn; most Sikh sources give evening.',['Siri','Shree']],
  ['g-majh','Majh','ਮਾਝ','S R g G m P D n N','S R m P N S','S n D P D m G m R P g R g S R N S','First quarter of night','Said to come from a folk tune of the Majha region. Guru Arjan’s Baramaha and Guru Nanak’s Var Majh are in it.',['Maajh']],
  ['g-gauri','Gauri','ਗਉੜੀ','S r G m P d N','S r G r m P N S','S N d m P d P m G r G r S N S','First quarter of night','Made by adding a shade of Poorvi to Bhairo. It has many mixed forms: Gauri Purbi, Deepaki, Malva, Mala, Majh, Sorath.',['Gaudi']],
  ['g-asa','Asa','ਆਸਾ','S R G m P D N','S R m P D S','S N D P m G R S R G S','First quarter of day','Used by six Gurus. Its mood is inspiration and courage. Gurnam Singh gives the first quarter of morning and of night; Wikipedia gives evening.',['Aasa']],
@@ -1043,23 +1051,23 @@ const GUR = [
  ['g-gond','Gond','ਗੋਂਡ','S R G m P D N','S R G m P D N D N S','S N D N P m G R S','Second quarter of day','',['Gaund']],
  ['g-ramkali','Ramkali','ਰਾਮਕਲੀ','S r G m M P d n N','S G m P d N S','S N d P M P d n d P G m r S','First quarter of day','',['Raamkali']],
  ['g-nat-narayan','Nat Narayan','ਨਟ ਨਾਰਾਇਨ','S R G m M P D N','S m G m R M P D N S','S D P M D P G m R S','Second quarter of night','',['Nut Narayan']],
- ['g-mali-gaura','Mali Gaura','ਮਾਲੀ ਗਉੜਾ','S r G M P d D N',null,'S N d P M N D M G r S','Fourth quarter of day','The scan of this scale was partly unreadable.',['Maali Gaura']],
- ['g-maru','Maru','ਮਾਰੂ','S R G m M P d D n N','S G m P D N S','S n D P M P d N d P m G R S','Third quarter of day','Printed with ten notes; worth checking against the book.',['Maaru']],
- ['g-tukhari','Tukhari','ਤੁਖਾਰੀ','S R g M P D n N','N S g M P N S','S N D P n D P M g R S','Fourth quarter of day','Not in the ancient treatises. Gurnam Singh places it in ‘Dharamwati’.',['Tukhaari']],
+ ['g-mali-gaura','Mali Gaura','ਮਾਲੀ ਗਉੜਾ','S r G M P d D N',null,'S N d P M N D M G r S','Fourth quarter of day','',['Maali Gaura']],
+ ['g-maru','Maru','ਮਾਰੂ','S R G m M P d D n N','S G m P D N S','S n D P M P d N d P m G R S','Third quarter of day','Uses both forms of Ma, Dha and Ni.',['Maaru']],
+ ['g-tukhari','Tukhari','ਤੁਖਾਰੀ','S R g M P D n N','N S g M P N S','S N D P n D P M g R S','Fourth quarter of day','Not in the ancient treatises. Gurnam Singh places it in Dharamwati thaat.',['Tukhaari']],
  ['g-kedara','Kedara','ਕੇਦਾਰਾ','S R m M P D N',null,'S N D P M P D P m R S','First quarter of night','Simple and ancient, expressing humility.',['Kedar']],
  ['g-bhairao','Bhairao','ਭੈਰਉ','S r G m P d N','S r G m P d N S','S N d P G m r S','Dawn','',['Bhairo','Bhairon']],
- ['g-basant','Basant','ਬਸੰਤੁ','S R G m P D N','S G m D N S','S N D P m G R S','Second quarter of day','Sung in spring. Gurnam Singh’s all-natural scale is unlike Hindustani Basant. Guru Nanak and Guru Amar Das composed in it; there is also a mixed Basant Hindol.',['Basantu','Vasant'],'Spring'],
+ ['g-basant','Basant','ਬਸੰਤੁ','S R G m P D N','S G m D N S','S N D P m G R S','Second quarter of day','Sung in spring. Gurnam Singh’s all-shuddh scale is unlike Hindustani Basant. Guru Nanak, Guru Amar Das, Guru Ram Das, Guru Arjan and Guru Tegh Bahadur composed in it, as did Bhagats Kabir and Namdev; there is also a mixed Basant Hindol.',['Basantu','Vasant'],'Spring'],
  ['g-sarang','Sarang','ਸਾਰੰਗ','S R m P n N','S R m P N S','S n P m R N S','Third quarter of day','',['Saarang']],
  ['g-malar','Malar','ਮਲਾਰ','S R G m P D n N',null,'S D n P m G m R S','Third quarter of day','Sung in the rainy season.',['Malhar','Mallar'],'Monsoon'],
  ['g-kanara','Kanara','ਕਾਨੜਾ','S R g m P n N','S R g m P N S','S n P m P g m R S','Second quarter of night','',['Kanra','Kanada']],
  ['g-kalyan','Kalyan','ਕਲਿਆਨ','S R G M P D N','N R G M P M D N S',null,'First quarter of night','Joy, spiritual ecstasy, peace.',['Kaliyan','Kaliaan']],
- ['g-prabhati','Prabhati','ਪ੍ਰਭਾਤੀ','S R G P D N','S R G P D S','S N D N P G R S','First quarter of day','Printed with no Ma at all; worth checking against the book.',['Parbhati']],
+ ['g-prabhati','Prabhati','ਪ੍ਰਭਾਤੀ','S R G P D N','S R G P D S','S N D N P G R S','First quarter of day','Omits Ma entirely.',['Parbhati']],
  ['g-jaijawanti','Jaijawanti','ਜੈਜਾਵੰਤੀ','S R g G m P D n N','S R G m P N S','S n D P D m R g R S','Second quarter of night','Last of the 31 ragas. Guru Tegh Bahadur’s four hymns on detachment are in it.',['Jaijavanti']],
 ];
 GUR.forEach(([id,n,gm,notes,up,down,pr,txt,aka,season],i)=>X(id,n,'gur','gur',notes,txt,{
   up: up||undefined, down: down||undefined, aka:[gm,...aka], time: PRAHAR[pr] + (season ? ', '+season.toLowerCase() : ''),
-  prahar: pr, season: season||undefined, order: i+1, ...cite('gs1','gs2')}));
-[['g-tilang','tilang'],['g-ramkali','ramkali'],['g-kedara','kedar'],['g-bhairao','bhairav'],['g-kalyan','yaman'],['g-jaijawanti','jaijaiwanti'],['g-todi','miyan-ki-todi']].forEach(p=>L('eq',...p));
+  prahar: pr, season: season||undefined, order: i+1, ...cite('gs1','gs2','gs3')}));
+[['g-tilang','tilang'],['g-ramkali','ramkali'],['g-bhairao','bhairav'],['g-kalyan','yaman'],['g-jaijawanti','jaijaiwanti'],['g-todi','miyan-ki-todi']].forEach(p=>L('eq',...p));
 [['g-gujri','gurjari'],['g-sri','shree'],['g-jaitsri','poorvi'],['g-bilaval','alhaiya-bilawal'],['g-sarang','brindavani'],['g-malar','miyan-malhar'],['g-kanara','darbari'],['g-bihagra','bihag']].forEach(p=>L('kin',...p));
 L('trap','g-basant','basant');
 
@@ -1068,25 +1076,26 @@ add({id:'odi',n:'Odissi',p:'root',k:'trad',t:'odi',aka:['ଓଡ଼ିଶୀ ସ�
  txt:"The classical music of Odisha, with its own treatises: Gita Prakasha (1565), Sangeeta Kalpalata (about 1623), Natya Manorama (1696) and Sangeeta Narayana (17th or 18th century). Jayadeva’s 12th-century Gita Govinda is one of the earliest works to name the raga and tala of each song, and most of its ragas are still sung. Odisha asked for classical status for the music in 2020; in 2021 the central government replied that it confers that status on no music form."});
 const ODI = [
  ['o-baradi','Baradi','ବରାଡ଼ି','S r G M P d N',"S r G M P d N S'","S' N d P M G r S",'A primary Odissi mela raga. Ga is vadi and Ni samvadi; associated with karuna (pathos).',['inz','om']],
- ['o-sokabaradi','Sokabaradi','ଶୋକବରାଡ଼ି','S r g M P d N',"S r g M P d N S'","S' N d P M g r S",'Its own mela, with a solemn mood. Sources disagree on Ni: one gives it komal, which would make a different scale. Lokanath Pala also calls it Todi, but its notes differ from Hindustani Todi.',['inz']],
+ ['o-sokabaradi','Sokabaradi','ଶୋକବରାଡ଼ି','S r g M P d N',"S r g M P d N S'","S' N d P M g r S",'Its own mela, with a solemn mood. Sources disagree on Ni: Wikipedia gives komal Ni, which makes a different scale. Lokanath Pala also calls it Todi, but its notes differ from Hindustani Todi.',['inz']],
  ['o-ramakeri','Ramakeri','ରାମକେରୀ','S r G M P d N',"S r G P d S'","S' N d P M G r S",'Dwells on Ga and evokes a solemn mood. Its parent mela is Baradi.',[]],
- ['o-sri','Sri','ଶ୍ରୀ','S R g m P D n',null,null,'The first raga defined in Sangeeta Narayana, for songs of love or heroism; now rare. Jiwan Pani says the traditional form has komal Ga and Ni, ‘in some ways a combination of the Bageshri and Kafi’, unlike Hindustani Shree. Wikipedia gives a slightly different scale.',['pani']],
+ ['o-sri','Sri','ଶ୍ରୀ','S R g m P D n',null,null,'The first raga defined in Sangeeta Narayana, for songs of love or heroism; now rare. Jiwan Pani says the traditional form has komal Ga and Ni, ‘in some ways a combination of the Bageshri and Kafi’, unlike Hindustani Shree.',['pani']],
  ['o-basanta','Basanta','ବସନ୍ତ','S R G m P D n',null,null,'Sung any time in spring. The traditional form has only Ni flat, with Pa as vadi; Jiwan Pani calls today’s komal Re and Dha a drift from tradition.',['pani'],'Spring'],
  ['o-kamodi','Kamodi','କାମୋଦୀ','S R G m P D n',null,null,'A raga specific to Odisha. Lokanath Pala lists it as a mela with flat Ni.',['inz','om']],
  ['o-kalyana','Kalyana','କଲ୍ୟାଣ','S R G M P D N',null,null,'One of the primary Odissi mela ragas, with tivra Ma.',['inz','om']],
  ['o-bhairabi','Bhairabi','ଭୈରବୀ','S r g m P d n',null,null,'A primary Odissi mela raga, also among the Charyapada and Gita Govinda ragas. Same notes as Hindustani Bhairavi, not Carnatic Bhairavi.',['inz','om']],
  ['o-chakrabak','Chakrabak','ଚକ୍ରବାକ','S r G m P D n',null,null,'One of Lokanath Pala’s 32 melas, described as the Ahir Bhairav of Hindustani music.',['inz']],
  ['o-kokila','Kokila','କୋକିଳା',null,null,null,'Same notes as Bhupali and Mohanam, but a different movement and mood.',['inz']],
- ['o-suddhakausiki','Suddha Kausiki','ଶୁଦ୍ଧ କୌଶିକୀ',null,null,null,'Very close to Malkauns and Carnatic Hindolam. Kausika is an ancient name, found in the Naradiya Siksha, and is still popular.',['inz','pani']],
+ ['o-suddhakausiki','Suddha Kausiki','ଶୁଦ୍ଧ କୌଶିକୀ',null,null,null,'Very close to Malkauns and Carnatic Hindolam. Kausika is an ancient name, found in the Naradiya Siksha, and is still popular.',['inz','om']],
  ['o-dhanasri','Dhanasri','ଧନାଶ୍ରୀ','S R g m P D n',"S g m P n S'","S' n D P m g R S",'Its own mela; Pa vadi, Sa samvadi; pathos. A raga specific to Odisha, not the same as Carnatic Dhanyasi.',['om']],
  ['o-abhiri','Abhiri','ଆଭୀରୀ','S g m P d n',"S g m P d n S'","S' n d P m g S",'Six notes, in Karnata mela; pathos.',[]],
  ['o-kedarakamodi','Kedara Kamodi','କେଦାର କାମୋଦୀ','S R G m P D n N','S m G R G m P D n D P N S\'',"S' n D P m G R S",'A blend of Kedara and Kamodi in Sri mela; romantic mood.',[]],
  ['o-debagandhari','Debagandhari','ଦେବଗାନ୍ଧାରୀ','S R G m P d N',"S R G m P d N S'","S' N d P m G R S",'Its own mela in Odissi.',[]],
- ['o-saveri','Shavari','ଶାବେରୀ',null,null,null,'Treatises define it with six notes; Jiwan Pani says it is now sung pentatonic going up, very like Jogiya, which does not follow tradition.',['pani'],null,['Saveri']],
+ ['o-saveri','Shavari','ଶାବରୀ',null,null,null,'Treatises define it with six notes; Jiwan Pani says it is now sung pentatonic going up, very like Jogiya, which does not follow tradition.',['pani'],null,['Saveri']],
 ];
+const ODIWP = {'o-baradi':'Baradi','o-sokabaradi':'Sokabaradi','o-ramakeri':'Ramakeri','o-dhanasri':'Dhanasri','o-abhiri':'Abhiri','o-kedarakamodi':'Kedara_Kamodi','o-debagandhari':'Debagandhari'};
 ODI.forEach(([id,n,od,notes,up,down,txt,srcs,season,aka])=>X(id,n,'odi','odi',notes,txt,{
   up: up||undefined, down: down||undefined, aka:[od,...(aka||[])], time: season==='Spring' ? 'Spring' : undefined,
-  cite: [...srcs.map(k=>SRC[k]), {t:`Wikipedia: ${n} (Odissi raga)`,u:`https://en.wikipedia.org/wiki/${encodeURIComponent(n.replace(/ /g,'_'))}`}]}));
+  cite: [...srcs.map(k=>SRC[k]), ...(ODIWP[id] ? [{t:`Wikipedia: ${ODIWP[id].replace(/_/g,' ')}`,u:'https://en.wikipedia.org/wiki/'+ODIWP[id]}] : [])]}));
 [['o-chakrabak','ahir-bhairav']].forEach(p=>L('eq',...p));
 [['o-baradi','m51'],['o-ramakeri','m51'],['o-sokabaradi','m45'],['o-sri','m22'],['o-basanta','m28'],['o-kamodi','m28'],['o-kalyana','yaman'],['o-bhairabi','bhairavi-h'],
  ['o-kokila','mohanam'],['o-kokila','bhupali'],['o-suddhakausiki','malkauns'],['o-suddhakausiki','hindolam'],['o-dhanasri','m22'],['o-abhiri','m20'],['o-debagandhari','m27'],['o-saveri','jogiya']].forEach(p=>L('kin',...p));
@@ -1094,7 +1103,7 @@ ODI.forEach(([id,n,od,notes,up,down,txt,srcs,season,aka])=>X(id,n,'odi','odi',no
 
 // ---- Tamil pann ----
 add({id:'tam',n:'Tamil pann',p:'root',k:'trad',t:'tam',aka:['பண்','Pann','Tevaram'],...cite('tev','tis','wpann'),
- txt:"The melodic modes of ancient Tamil music. The Tevaram hymns to Shiva are set to 23 panns, arranged by mode, and are still sung by Odhuvars in Tamil temples. Since 1949 the Tamil Isai Sangam has held a yearly conference to match each pann with a modern Carnatic raga. These matches are scholarly conventions, not exact identities, and the sources disagree on several. No source gives the panns’ own notes, so they are shown without note dots."});
+ txt:"The melodic modes of ancient Tamil music. The Tevaram hymns to Shiva are set to about two dozen panns (Wikipedia counts 23; other lists give 24 or 25), many of them arranged by pann, and are still sung by Odhuvars in Tamil temples. Since 1949 the Tamil Isai Sangam has held a yearly conference to match each pann with a modern Carnatic raga. These matches are scholarly conventions, not exact identities, and the sources disagree on several. The sources used here do not give each pann’s own notes, so they are shown without note dots."});
 const TAM = [
  ['t-panchamam','Panchamam','பஞ்சமம்','Matched with Carnatic Ahiri by all three sources.',[]],
  ['t-puranirmai','Puranirmai','புறநீர்மை','Matched with Bhupalam.',[['eq','bhupalam']]],
@@ -1105,7 +1114,7 @@ const TAM = [
  ['t-viyazhakkurinji','Viyazhakkurinji','வியாழக்குறிஞ்சி','Matched with Saurashtram (mela 17).',[]],
  ['t-chikamaram','Chikamaram','சீகாமரம்','Matched with Nadanamakriya (mela 15).',[['kin','m15']]],
  ['t-kausikam','Kausikam','கௌசிகம்','Matched with Carnatic Bhairavi by all three sources.',[['eq','bhairavi-c']]],
- ['t-chentiruthi','Chentiruthi','செந்துருத்தி','One source matches it with Madhyamavati; another gives Nadanamakriya.',[['kin','madhyamavati']]],
+ ['t-chentiruthi','Chenturuthi','செந்துருத்தி','One source matches it with Madhyamavati; Tamil Isai Sangam’s list gives ‘Madhanamakriya’, probably Nadanamakriya.',[['kin','madhyamavati']]],
  ['t-pazhampanchuram','Pazhampanchuram','பழம்பஞ்சுரம்','Matched with Shankarabharanam (mela 29) by all three sources.',[['eq','m29']]],
  ['t-kolli','Kolli','கொல்லி','Matched with Navaroj (mela 29).',[['kin','m29']]],
  ['t-kollikauvanam','Kolli Kauvanam','கொல்லிக் கௌவாணம்','Matched with Navaroj (mela 29).',[['kin','m29']]],
@@ -1130,47 +1139,47 @@ add({id:'maq',n:'Maqam family',p:'root',k:'trad',t:'maq',aka:['مقام','Makam'
 add({id:'maq-ar',n:'Arabic maqam',short:'Arabic',p:'maq',k:'group',t:'maq',...cite('mw','abl','wam'),txt:"Maqam World groups the maqamat into eight families by their first jins (a small group of notes): Ajam, Bayati, Hijaz, Kurd, Nahawand, Nikriz, Rast and Sikah. Saba belongs to none."});
 add({id:'maq-tr',n:'Turkish makam',short:'Turkish',p:'maq',k:'group',t:'maq',...cite('wtm'),txt:"A makam joins a four-note and a five-note segment, and has its own path of development (seyir). Theory divides the octave into 53 commas, so pitches here are rounded."});
 add({id:'maq-az',n:'Azerbaijani mugham',short:'Mugham',p:'maq',k:'group',t:'maq',...cite('wmu','haj'),txt:"Seven main modes. UNESCO named Azerbaijani mugham a Masterpiece of the Oral and Intangible Heritage in 2003. Scales here are worked out from Uzeyir Hajibeyov’s tetrachord formulas on a twelve-note grid, so treat them as a guide."});
-add({id:'maq-sm',n:'Shashmaqam',short:'Shashmaqam',p:'maq',k:'group',t:'maq',...cite('wsm','lcsd'),txt:"‘The six maqams’ of Tajikistan and Uzbekistan, probably shaped in Bukhara and carried west largely by Bukharan Jews; UNESCO inscribed it in 2008. Each maqam is a suite of 30 to 40 pieces that opens slow and serious and ends light and fast, usually with the tanbur. No reliable source gives their scales."});
+add({id:'maq-sm',n:'Shashmaqam',short:'Shashmaqam',p:'maq',k:'group',t:'maq',...cite('wsm','lcsd'),txt:"‘The six maqams’ of Tajikistan and Uzbekistan, probably shaped in Bukhara and carried west largely by Bukharan Jews; UNESCO inscribed it in 2008. Each maqam gathers some 30 to 40 pieces that opens slow and serious and ends light and fast, usually with the tanbur. No reliable source gives their scales."});
 add({id:'maq-uy',n:'Uyghur Twelve Muqam',short:'Uyghur',p:'maq',k:'group',t:'maq',...cite('wuy'),txt:"The twelve suites of Uyghur music, each in three parts (naghma, dastan, mashrap). UNESCO recognised them in 2005; Amannisa Khan is credited with collecting and preserving them. No reliable source gives their scales."});
 const MQ = [
  ['ar-rast','Rast','maq-ar','راست',[0,2,3.5,5,7,9,10.5],'The main maqam of the Rast family and one of the most popular in Arabic music. The 3rd and 7th are half-flat; going down, the 7th becomes a plain flat. The name is Persian.',['mw','abl'],[['kin','rast-panjgah']]],
  ['ar-bayati','Bayati','maq-ar','بياتي',[0,1.5,3,5,7,8,10],'One of the most popular maqamat, with a half-flat 2nd that is usually lower than Rast’s half-flat.',['mw','abl'],[]],
  ['ar-sikah','Sikah','maq-ar','سيكاه',[0,1.5,3.5,5.5,7,8.5,10.5],'Starts on the half-flat 3rd of Rast. Scale built from Maqam World’s description of its ajnas.',['mw'],[['kin','segah']]],
- ['ar-hijaz','Hijaz','maq-ar','حجاز',[0,1,4,5,7,8,10],'Built on Jins Hijaz, with its wide step between the 2nd and 3rd. Wikipedia names Hindustani Basant Mukhari and Carnatic Vakulabharanam as relatives.',['mw','wam'],[['kin','m14'],['kin','basant-mukhari']]],
+ ['ar-hijaz','Hijaz','maq-ar','حجاز',[0,1,4,5,7,8,10],'Built on Jins Hijaz, with its wide step between the 2nd and 3rd. Its scale, the Phrygian dominant, is also that of Hindustani Basant Mukhari and Carnatic Vakulabharanam.',['mw','wam','wphd'],[['kin','m14'],['kin','basant-mukhari']]],
  ['ar-saba','Saba','maq-ar','صبا',[0,1.5,3,4,7,8,10],'Its lower notes span less than a fourth, so its octave is not pure. Linked with troubled, yearning feeling. Not part of any maqam family.',['mw','abl'],[]],
  ['ar-nahawand','Nahawand','maq-ar','نهاوند',[0,2,3,5,7,8,11],'Played like the minor scale; with Jins Hijaz on top it takes a raised 7th, with Jins Kurd a flat one.',['mw','abl'],[]],
  ['ar-ajam','Ajam','maq-ar','عجم',[0,2,4,5,7,9,11],'Uses the major scale.',['mw','abl'],[]],
  ['ar-kurd','Kurd','maq-ar','كرد',[0,1,3,5,7,8,10],'Uses the Phrygian scale.',['mw','abl'],[]],
- ['tr-rast','Rast','maq-tr','Rast',[0,2,3.5,5,7,9,11],'Tonic G (Rast), resting on D (Neva). Its 3rd is about 385 cents, closer to a natural 3rd than a true quarter tone. Going down, the 7th drops by a comma step.',['wtm'],[['kin','ar-rast']]],
- ['tr-ussak','Uşşak','maq-tr','Uşşâk',[0,1.5,3,5,7,8,10],'The Turkish relative of Bayati; its 2nd is darker than Bayati’s.',['wtm'],[['kin','ar-bayati']]],
+ ['tr-rast','Rast','maq-tr','Rast',[0,2,4,5,7,9,11],'Tonic G (Rast), resting on D (Neva). Its 3rd is about 385 cents, closer to a natural 3rd than a true quarter tone. Going down, the 7th (Irak, F♯) drops four commas to Acem (F).',['wtm'],[['kin','ar-rast']]],
+ ['tr-ussak','Uşşak','maq-tr','Uşşâk',[0,1.5,3,5,7,8,10],'The Turkish relative of Bayati. In Turkish practice its 2nd is darker (flatter) than that of the Turkish Beyati.',['wtm','wbay'],[['kin','ar-bayati']]],
  ['tr-hicaz','Hicaz','maq-tr','Hicâz',[0,1,4,5,7,8,10],'The Turkish Hijaz. Exact intonation varies.',['wtm'],[['kin','ar-hijaz'],['kin','m14']]],
  ['tr-huzzam','Hüzzam','maq-tr','Hüzzâm',null,'Rests on the segâh pitch, with nevâ as its dominant: a Hüzzam five-note segment with Hicaz above. No full pitch list found.',['tdv'],[['kin','ar-sikah']]],
- ['tr-saba','Saba','maq-tr','Sabâ',null,'Usually written on A with C as dominant; its 4th is played a little sharper than written.',['wtm'],[['kin','ar-saba']]],
- ['tr-nihavend','Nihavend','maq-tr','Nihâvend',null,'A transposed makam in Turkish music. No sourced scale found.',['tdv'],[['kin','ar-nahawand']]],
- ['tr-kurdi','Kürdi','maq-tr','Kürdî',[0,1,3,5,7,8,10],'Tonic Dügâh (A): a Kürdî four-note segment with Bûselik above.',['wtm'],[['kin','ar-kurd']]],
- ['az-rast','Rast','maq-az','Rast',[0,2,4,5,7,9,10],'‘Mother of mughams’, said to bring courage and cheerfulness.',['wmu','haj'],[['kin','rast-panjgah'],['kin','ar-rast']]],
- ['az-shur','Shur','maq-az','Şur',[0,2,3,5,7,8,10],'A joyful, lyrical mood. Hajibeyov notes that its tonic is not a main tone of the scale.',['wmu','haj'],[['kin','shur']]],
- ['az-segah','Segah','maq-az','Segah',[0,1,3,5,6,8,10],'Linked with love; in practice its tonic is half-flat. The scale worked out from Hajibeyov’s formula is uncertain.',['wmu','haj'],[['kin','segah']]],
- ['az-chahargah','Chahargah','maq-az','Çahargah',[0,1,4,5,7,8,11],'Brings excitement and passion.',['wmu','haj'],[['kin','chahargah']]],
- ['az-bayati-shiraz','Bayati-Shiraz','maq-az','Bayatı-Şiraz',null,'Melancholic. Its octave could not be settled from the formula.',['wmu','haj'],[]],
- ['az-shushtar','Shushtar','maq-az','Şüştər',null,'Hajibeyov’s texts give two conflicting formulas for it.',['wmu','haj'],[]],
- ['az-humayun','Humayun','maq-az','Hümayun',null,'Two tetrachords with a tone between them and two resting notes. Swapping its tetrachords gives Shushtar.',['wmu','haj'],[['kin','homayun']]],
+ ['tr-saba','Saba','maq-tr','Sabâ',null,'Usually written on A with C as dominant; its 4th is played a little sharper than written.',['wsaba'],[['kin','ar-saba']]],
+ ['tr-nihavend','Nihavend','maq-tr','Nihâvend',null,'A transposed makam in Turkish music. No sourced scale found.',['tdvn'],[['kin','ar-nahawand']]],
+ ['tr-kurdi','Kürdi','maq-tr','Kürdî',[0,1,3,5,7,8,10],'Tonic Dügâh (A): a Kürdî four-note segment with Bûselik above.',['wkur'],[['kin','ar-kurd']]],
+ ['az-rast','Rast','maq-az','Rast',[0,2,4,5,7,9,10],'‘Mother of mughams’, said to bring courage and cheerfulness.',['wrast','haj'],[['kin','rast-panjgah'],['kin','ar-rast']]],
+ ['az-shur','Shur','maq-az','Şur',[0,2,3,5,7,8,10],'A joyful, lyrical mood.',['wshur','haj'],[['kin','shur']]],
+ ['az-segah','Segah','maq-az','Segah',[0,1,3,5,6,8,10],'Linked with love; in practice its tonic is half-flat. The scale worked out from Hajibeyov’s formula is uncertain.',['wseg','haj'],[['kin','segah']]],
+ ['az-chahargah','Chahargah','maq-az','Çahargah',[0,1,4,5,7,8,11],'',['wmu','haj'],[['kin','chahargah']]],
+ ['az-bayati-shiraz','Bayati-Shiraz','maq-az','Bayatı-Şiraz',null,'Its octave could not be settled from the formula.',['wmu','haj'],[]],
+ ['az-shushtar','Shushtar','maq-az','Şüştər',null,'Hajibeyov gives a single formula for it; the full scale could not be settled from it.',['wmu','haj'],[]],
+ ['az-humayun','Humayun','maq-az','Hümayun',null,'Two tetrachords with a tone between them and two resting notes.',['wmu','haj'],[['kin','homayun']]],
  ['sm-buzruk','Buzruk','maq-sm',null,null,'The name means ‘greatness’.',['lcsd'],[]],
- ['sm-rost','Rost','maq-sm',null,null,'The name means ‘righteousness’.',['lcsd'],[['kin','ar-rast']]],
- ['sm-navo','Navo','maq-sm',null,null,'The name means ‘melody’.',['lcsd'],[['kin','nava']]],
+ ['sm-rost','Rost','maq-sm',null,null,'The name means ‘righteousness’.',['lcsd'],[['res','ar-rast']]],
+ ['sm-navo','Navo','maq-sm',null,null,'The name means ‘melody’.',['lcsd'],[['res','nava']]],
  ['sm-dugoh','Dugoh','maq-sm',null,null,'The name means ‘the second note of a scale’.',['lcsd'],[]],
- ['sm-segoh','Segoh','maq-sm',null,null,'The name means ‘the third note of a scale’.',['lcsd'],[['kin','segah']]],
+ ['sm-segoh','Segoh','maq-sm',null,null,'The name means ‘the third note of a scale’.',['lcsd'],[['res','segah']]],
  ['sm-iroq','Iroq','maq-sm',null,null,'The name means ‘Iraq’.',['lcsd'],[]],
  ['uy-rak','Rak','maq-uy','راك مۇقامى',null,'',['wuy'],[]],
  ['uy-chebbiyat','Chebbiyat','maq-uy','چەببىيات مۇقامى',null,'',['wuy'],[]],
- ['uy-segah','Sëgah','maq-uy','سىگاھ مۇقامى',null,'',['wuy'],[['kin','segah']]],
- ['uy-chahargah','Chahargah','maq-uy','چاھارگاھ مۇقامى',null,'',['wuy'],[['kin','chahargah']]],
+ ['uy-segah','Sëgah','maq-uy','سىگاھ مۇقامى',null,'',['wuy'],[['res','segah']]],
+ ['uy-chahargah','Chahargah','maq-uy','چاھارگاھ مۇقامى',null,'',['wuy'],[['res','chahargah']]],
  ['uy-penjigah','Penjigah','maq-uy','پەنجىگاھ مۇقامى',null,'',['wuy'],[]],
  ['uy-ozhal','Öz’hal','maq-uy','ئۆزھال مۇقامى',null,'',['wuy'],[]],
- ['uy-ejem','Ejem','maq-uy','ئەجەم مۇقامى',null,'',['wuy'],[['kin','ar-ajam']]],
- ['uy-oshaq','Oshaq','maq-uy','ئوشاق مۇقامى',null,'',['wuy'],[['kin','tr-ussak']]],
- ['uy-bayat','Bayat','maq-uy','بايات مۇقامى',null,'',['wuy'],[['kin','ar-bayati']]],
- ['uy-nawa','Nawa','maq-uy','ناۋا مۇقامى',null,'',['wuy'],[['kin','nava']]],
+ ['uy-ejem','Ejem','maq-uy','ئەجەم مۇقامى',null,'',['wuy'],[['res','ar-ajam']]],
+ ['uy-oshaq','Oshaq','maq-uy','ئوشاق مۇقامى',null,'',['wuy'],[['res','tr-ussak']]],
+ ['uy-bayat','Bayat','maq-uy','بايات مۇقامى',null,'',['wuy'],[['res','ar-bayati']]],
+ ['uy-nawa','Nawa','maq-uy','ناۋا مۇقامى',null,'',['wuy'],[['res','nava']]],
  ['uy-mushawrek','Mushawrek','maq-uy','مۇشاۋىرەك مۇقامى',null,'',['wuy'],[]],
  ['uy-iraq','Iraq','maq-uy','ئىراق مۇقامى',null,'',['wuy'],[]],
 ];
@@ -1182,50 +1191,50 @@ const U = (t,u) => ({t,u});
 add({id:'reg',n:'Regional traditions',short:'Regional',p:'root',k:'trad',t:'reg',
  txt:"Raga music that grew up around temples, satras, shrines and courts across South Asia, each with its own names and repertoire. Many names match Hindustani ragas but the music differs, so a shared name is not treated as the same raga unless a source says so."});
 add({id:'reg-asm',n:'Borgeet (Assam)',short:'Borgeet',p:'reg',k:'group',t:'reg',aka:['বৰগীত','Bargit'],cite:[U('Wikipedia: Borgeet','https://en.wikipedia.org/wiki/Borgeet'),U('Sankaradeva.com: ragas of the Bargit','https://sankaradeva.com/?p=261'),U('The Sentinel: Borgeet, ragas of spirituality','https://www.sentinelassam.com/more-news/editorial/borgeet-ragas-of-spirituality')],
- txt:"Devotional songs composed by Srimanta Sankardev and Madhavdev in the 15th and 16th centuries, which open prayer in Satras and Namghars. Closer to dhrupad than khyal; ragas are used but raginis are not. Sankardev made 24 ragas and Madhavdev 7, and each belongs to a time of day. The Sentinel says the names resemble Hindustani ragas ‘but in reality, these are different’. Others on the 36-raga list: Ahir, Barari, Bhupali, Gandhar, Gauri, Kamod, Kau, Kedar, Karunyakedar, Lalit, Mallar, Nat, Purbi, Saranga, Sri, Sri-Gandhar, Sri-Gauri, Sripayar, Suhai, Syam, Syamgera."});
+ txt:"Devotional songs composed by Srimanta Sankardev and Madhavdev in the 15th and 16th centuries, which open prayer in Satras and Namghars. Closer to dhrupad than khyal; ragas are used but raginis are not. Each is sung at a suitable time of day. The Sentinel says they align with Indian classical traditions but have distinctive regional variations. Others on the 36-raga list: Ahir, Barari, Bhupali, Gandhar, Gauri, Kamod, Kau, Kedar, Karunyakedar, Lalit, Mallar, Nat, Purbi, Saranga, Sri, Sri-Gandhar, Sri-Gauri, Sripayar, Suhai, Syam, Syamgera."});
 add({id:'reg-mni',n:'Nata Sankirtana (Manipur)',short:'Manipur',p:'reg',k:'group',t:'reg',aka:['Manipuri Sankirtana'],cite:[U('Wikipedia: Meitei Sankirtana','https://en.wikipedia.org/wiki/Meitei_Sankirtana'),U('Imphal Review: Manipuri Vaishnava music and Sattriya Ojapali','https://imphalreviews.in/manipuri-vaishnava-music-and-the-sattriya-ojapali-music-of-assam-a-fresh-look-part-1/')],
- txt:"Manipur’s temple singing and drumming, shaped under Rajarshi Bhagyachandra (1763–1798) and inscribed by UNESCO in 2013. A performance moves through Raga Houba, Raga Taba, Mel, Tanchap, Menkup, Swadhin and Bijoy, and the drum (pung) raga leads into the song (ishei) raga. Six ‘raga purushas’ are named in theory, with 36 raginis and about 40 uparagas. No well-sourced list of distinct Manipuri raga names was found."});
-add({id:'reg-ksh',n:'Sufiana mousiqi (Kashmir)',short:'Kashmir',p:'reg',k:'group',t:'reg',aka:['Sufiana kalam'],cite:[U('IJIH: Sufiana music of Kashmir','https://ijih.org/volumes/article/609'),U('Fair Observer: Ustad Ramzan Joo','https://www.fairobserver.com/world-news/india-news/learn-more-about-miraculous-kashmiri-music-and-ustaad-ramzan-joo/')],
+ txt:"Manipur’s temple singing and drumming, shaped under Rajarshi Bhagyachandra (reigned 1759–61 and 1763–98) and inscribed by UNESCO in 2013. A performance moves through Raga Houba, Raga Taba, Mel, Tanchap, Menkup, Swadhin and Bijoy, and the drum (pung) raga leads into the song (ishei) raga. Six ‘raga purushas’ are named in theory, with 36 raginis and about 40 uparagas. No well-sourced list of distinct Manipuri raga names was found."});
+add({id:'reg-ksh',n:'Sufiana mousiqi (Kashmir)',short:'Kashmir',p:'reg',k:'group',t:'reg',aka:['Sufiana kalam'],cite:[U('IJIH: Sufiana music of Kashmir','https://ijih.org/volumes/article/609'),U('Fair Observer: Ustad Ramzan Joo','https://www.fairobserver.com/world-news/india-news/learn-more-about-miraculous-kashmiri-music-and-ustaad-ramzan-joo/'),U('University of Kashmir: BPA Sufiyana Santoor syllabus','https://imfa.uok.edu.in/Files/115980e9-9bab-4c6a-834c-de9c5cc173f8/Menu/BPA_SUFIYANASANTOOR_9a9e9cc8-8e7d-43f5-b4a0-aa4891330315.pdf')],
  txt:"Kashmir’s Sufi art music, Central Asian and Persian in origin and touched by Indian music under the Mughals. Its modes are called maqams, ‘a counterpart of Indian raga’: about 54 once, 20 to 25 still in use. Habba Khatun is credited with making Rast-Kashmiri out of Rast-Farsi. Other maqams on the University of Kashmir syllabus: Araaq, Hussaini, Buzurg, Rahavi, Zangoola, Bousleek, Ushaaq, Ashiraan, Awzaal, Kohi, Chargah, Segah, Dhanasiri, Nawa, Bastnigaar, Khamanch."});
 add({id:'reg-pak',n:'Pakistan',short:'Pakistan',p:'reg',k:'group',t:'reg',cite:[U('Wikipedia: Kafi','https://en.wikipedia.org/wiki/Kafi'),U('Wikipedia: Sindhi music','https://en.wikipedia.org/wiki/Sindhi_music'),U('Wikipedia: Sham Chaurasia gharana','https://en.wikipedia.org/wiki/Sham_Chaurasia_gharana')],
  txt:"Hindustani classical music continued in Pakistan after 1947: the Sham Chaurasia gharana of Nazakat and Salamat Ali Khan settled in Multan and then Lahore, and Abida Parveen studied with Salamat. Punjab and Sindh have the Sufi kafi, sung to the poetry of Bulleh Shah, Shah Hussain, Shah Latif, Sachal Sarmast and Khwaja Ghulam Farid. Shah Abdul Latif’s Shah Jo Risalo is arranged in 30 surs, sung as raags."});
 add({id:'reg-npl',n:'Nepal (Newar dapha)',short:'Nepal',p:'reg',k:'group',t:'reg',cite:[U('Wikipedia: Dapha music','https://en.wikipedia.org/wiki/Dapha_music'),U('Wikipedia: Newar music','https://en.wikipedia.org/wiki/Newar_music'),U('Himal: Where is shastriya sangeet?','https://himalmag.com/where-is-shastriya-sangeet')],
  txt:"Newar dapha is devotional singing based on classical ragas, which flourished under the Malla kings. Its ragas follow a fixed calendar of hours and seasons; Deepak is played when a monarch dies. Under the Ranas, Kathmandu was an important centre of shastriya sangeet with ties to Benaras, Lucknow and Calcutta. The times below come from Wikipedia’s dapha schedule."});
 add({id:'reg-slk',n:'Sri Lanka',short:'Sri Lanka',p:'reg',k:'group',t:'reg',cite:[U('Wikipedia: W. D. Amaradeva','https://en.wikipedia.org/wiki/W._D._Amaradeva'),U('Wikipedia: Sunil Santha','https://en.wikipedia.org/wiki/Sunil_Santha'),U('Wikipedia: Ramanathan Academy of Fine Arts','https://en.wikipedia.org/wiki/Ramanathan_Academy_of_Fine_Arts')],
- txt:"Sri Lanka has no separate named raga system. Sinhala composers trained at Bhatkhande in Lucknow: Sunil Santha chose not to copy Indian songs, while W. D. Amaradeva blended Sinhala folk song with North Indian ragas to create sarala gee. In the Tamil north, the Ramanathan Academy of Fine Arts (University of Jaffna) teaches Carnatic music."});
+ txt:"Sri Lanka has no separate named raga system. Sinhala composers trained at the Bhatkhande Music Institute in Lucknow: Sunil Santha chose not to copy Indian songs, while W. D. Amaradeva’s blend of Sinhala folk song with North Indian ragas was vital to the sarala gee genre. In the Tamil north, the Ramanathan Academy of Fine Arts (University of Jaffna) teaches Tamil classical music and Bharatanatyam."});
 const sameName = h => h ? ` It shares its name with the Hindustani raga ${h}, but no source says they are the same.` : '';
 const REG = [
- ['a-dhanashri','Dhanashri','reg-asm',null,'Sankaradeva.com notes its resemblance to Bhimpalasi. Sankardev’s first borgeet, ‘Mana Meri Ram Charanhi Lagu’, is in Dhanashri.',[['kin','bhimpalasi']],[1,2],{aka:['Dhanasri']}],
+ ['a-dhanashri','Dhanashri','reg-asm',null,'Sankaradeva.com notes its resemblance to Bhimpalasi. Sankardev’s first borgeet, ‘Mana Meri Ram Charanhi Lagu’, is in Dhanashri.',[['kin','bhimpalasi']],[1,3],{aka:['Dhanasri']}],
  ['a-basanta','Basanta','reg-asm','S R G M P D N','Tivra Ma, all other notes natural. Sankaradeva.com says it ‘tallies with Yaman’ but warns against simply calling it Yaman.',[['kin','yaman']],[1]],
- ['a-asowari','Asowari','reg-asm',null,'Paired with yati-maan tala. In Ankiya Bhaona plays, good and pious characters enter to it.'+sameName('Asavari'),[],[0]],
+ ['a-asowari','Asowari','reg-asm',null,'Paired with yati-maan tala. In Ankiya Bhaona plays, good and pious characters enter to it.'+sameName('Asavari'),[],[0,2]],
  ['a-kalyan','Kalyan','reg-asm',null,'Paired with kharmaan tala.'+sameName('Yaman (Kalyan)'),[],[0]],
- ['a-sindhura','Sindhura','reg-asm',null,'Fixed for the entrance of Krishna or Rama in Ankiya Bhaona.',[],[]],
- ['a-kanara','Kanara','reg-asm',null,'Used for the entrance of a proud, powerful character such as Duryodhana or Ravana.',[],[1]],
- ['a-bhatiyali','Bhatiyali','reg-asm',null,'One of the prominent borgeet ragas, also in the compound Tur-Bhatiyali. Compare the Bengal boat-song genre of the same name.',[['res','bhatiyali']],[]],
- ['a-belowar','Belowar','reg-asm',null,'One of the prominent borgeet ragas.',[],[]],
+ ['a-sindhura','Sindhura','reg-asm',null,'Fixed for the entrance of Krishna or Rama in Ankiya Bhaona.',[],[2]],
+ ['a-kanara','Kanara','reg-asm',null,'Used for the entrance of a proud, powerful character such as Duryodhana or Ravana.',[],[2]],
+ ['a-bhatiyali','Bhatiyali','reg-asm',null,'On the 36-raga list; also in the compound Tur-Bhatiyali. Compare the Bengal boat-song genre of the same name.',[['res','bhatiyali']],[]],
+ ['a-belowar','Belowar','reg-asm',null,'Named among the prominent ragas of Ankiya Bhaona.',[],[2]],
  ['a-mahur','Mahur','reg-asm',null,'On the 36-raga list, also in the compound Mahur-Dhanasri.',[],[1]],
  ['a-tur','Tur','reg-asm',null,'On the 36-raga list, also in Tur-Basanta and Tur-Bhatiyali.',[],[1]],
- ['mn-mallab','Mallab','reg-mni',null,'One of the six raga purushas. Musicologist L. Birendra Kumar Singh noted its likeness to Assamese Ojapali.',[],[1]],
- ['mn-mallar','Mallar','reg-mni',null,'One of the six raga purushas.'+sameName('Malhar'),[],[1]],
- ['mn-shri','Shri','reg-mni',null,'One of the six raga purushas.'+sameName('Shree'),[],[1]],
- ['mn-basanta','Basanta','reg-mni',null,'One of the six raga purushas.'+sameName('Basant'),[],[1]],
- ['mn-hindol','Hindol','reg-mni',null,'One of the six raga purushas.',[],[1]],
- ['mn-karnataka','Karnataka','reg-mni',null,'One of the six raga purushas.',[],[1]],
- ['k-rast-kashmiri','Rast-e-Kashmiri','reg-ksh',null,'The most popular maqam of the Sufiana repertoire, made by Habba Khatun from Rast-Farsi.',[['kin','k-rast-farsi']],[0]],
+ ['mn-mallab','Mallab','reg-mni',null,'One of the six raga purushas. Musicologist L. Birendra Kumar Singh noted that Bangdesh (Ariba) Pala resembles Assamese Ojapali, especially in raga Mallab.',[],[0]],
+ ['mn-mallar','Mallar','reg-mni',null,'One of the six raga purushas.'+sameName('Malhar'),[],[0]],
+ ['mn-shri','Shri','reg-mni',null,'One of the six raga purushas.'+sameName('Shree'),[],[0]],
+ ['mn-basanta','Basanta','reg-mni',null,'One of the six raga purushas.'+sameName('Basant'),[],[0]],
+ ['mn-hindol','Hindol','reg-mni',null,'One of the six raga purushas.',[],[0]],
+ ['mn-karnataka','Karnataka','reg-mni',null,'One of the six raga purushas.',[],[0]],
+ ['k-rast-kashmiri','Rast-Kashmiri','reg-ksh',null,'The most popular maqam of the Sufiana repertoire; Habba Khatun is often credited with making it from Rast-Farsi.',[['kin','k-rast-farsi']],[0]],
  ['k-rast-farsi','Rast-Farsi','reg-ksh',null,'The Persian parent of Rast-Kashmiri.',[['kin','rast-panjgah']],[0]],
- ['k-kalyan','Kalyan','reg-ksh',null,'A first-year maqam in the University of Kashmir syllabus.'+sameName('Yaman (Kalyan)'),[],[]],
- ['k-nowroz','Nowroz','reg-ksh',null,'Nowroz-e-Saba is on the syllabus; Nawroz-e-Arab is named among the most difficult maqams.',[],[1]],
- ['k-bayat','Bayaat','reg-ksh',null,'A first-year maqam, set to the tala Dou-ek.',[['kin','ar-bayati']],[]],
- ['k-sindhuri','Sindhuri','reg-ksh',null,'Among the most difficult maqams; on the final-year syllabus as Sandhoor.',[],[1]],
+ ['k-kalyan','Kalyan','reg-ksh',null,'A first-year maqam in the University of Kashmir syllabus.'+sameName('Yaman (Kalyan)'),[],[2]],
+ ['k-nowroz','Nowroz','reg-ksh',null,'Nowroz-e-Saba is on the syllabus; Nawroz-e-Arab is named among the most difficult maqams.',[],[1,2]],
+ ['k-bayat','Bayaat','reg-ksh',null,'A first-year maqam, practised with Kalyan and Nowroz-e-Saba in the talas Dou-ek and Chap Andaz.',[['kin','ar-bayati']],[2]],
+ ['k-sindhuri','Sindhuri','reg-ksh',null,'Among the most difficult maqams; on the final-year syllabus as Sandhoor.',[],[1,2]],
  ['k-jazvanti','Jazvanti','reg-ksh',null,'Among the most difficult maqams.'+sameName('Jaijaiwanti'),[],[1]],
  ['k-dev-gandhar','Dev-Gandhar','reg-ksh',null,'Among the most difficult maqams.',[],[1]],
- ['k-bahaar','Bahaar','reg-ksh',null,'A third-year maqam.'+sameName('Bahar'),[],[]],
- ['k-purbi','Purbi','reg-ksh',null,'A syllabus maqam in years 3 and 4.'+sameName('Poorvi'),[],[]],
- ['k-jhinjooti','Jhinjooti','reg-ksh',null,'A syllabus maqam in years 3 and 4.',[],[]],
- ['k-mahoor','Mahoor','reg-ksh',null,'A final-year maqam.',[['kin','mahur']],[]],
+ ['k-bahaar','Bahaar','reg-ksh',null,'A third-year maqam.'+sameName('Bahar'),[],[2]],
+ ['k-purbi','Purbi','reg-ksh',null,'A syllabus maqam in years 3 and 4.'+sameName('Poorvi'),[],[2]],
+ ['k-jhinjooti','Jhinjooti','reg-ksh',null,'A syllabus maqam in years 3 and 4.',[],[2]],
+ ['k-mahoor','Mahoor','reg-ksh',null,'A final-year maqam.',[['kin','mahur']],[2]],
  ['pk-pahadi','Pahadi','reg-pak','S R G P D','Scroll calls it ‘a sort of patron raga of Punjab’. Built on Bhupali’s notes, with komal Ga as an ornament; thought to come from Kashmiri or Bengali folk tunes.',[['kin','bhupali']],[0,1],{time:'Evening'}],
- ['pk-sindhi-bhairavi','Sindhi Bhairavi','reg-pak','S r R g m P d D n','Said to come from Sindh. It gives natural Re more weight than Bhairavi does; Rais Khan used it as a base.',[['kin','bhairavi-h']],[2,3],{time:'Morning'}],
- ['pk-kafi','Kafi (Sufi song)','reg-pak',null,'The kafi song form of Punjab and Sindh shares its name with raga Kafi, but no source ties the genre to that raga.',[],[4]],
+ ['pk-sindhi-bhairavi','Sindhi Bhairavi','reg-pak','S r R g m P d D n','Said to come from Sindh. It gives natural Re more weight than Bhairavi does;',[['kin','bhairavi-h']],[2],{time:'Morning'}],
+ ['pk-kafi','Kafi (Sufi song)','reg-pak',null,'The kafi song form of Punjab and Sindh shares its name with raga Kafi, but no source ties the genre to that raga.',[],[3,4]],
  ['pk-sur-kalyan','Sur Kalyaan','reg-pak',null,'The first sur of Shah Jo Risalo, sung as a raag.',[],[5]],
  ['pk-sur-yaman-kalyan','Sur Yaman Kalyaan','reg-pak',null,'A sur of Shah Jo Risalo.',[],[5]],
  ['pk-sur-khambhat','Sur Khambhat','reg-pak',null,'A sur of Shah Jo Risalo.',[],[5]],
@@ -1234,7 +1243,7 @@ const REG = [
  ['pk-sur-bilawal','Sur Bilawal','reg-pak',null,'A sur of Shah Jo Risalo.',[],[5]],
  ['pk-sur-sorath','Sur Sorath','reg-pak',null,'A sur of Shah Jo Risalo.',[],[5]],
  ['np-kola','Kola','reg-npl',null,'First slot of the dapha day.',[],[],{time:'Midnight to 1 am'}],
- ['np-malawa','Mālawā','reg-npl',null,'Listed twice in the dapha schedule, as Mālawā and Māluwā.',[],[],{time:'2 to 3 am; 9 am to noon'}],
+ ['np-malawa','Mālawā','reg-npl',null,'Mālawā (2 to 3 am); the schedule also has a Māluwā (9 am to noon), possibly the same raga.',[],[],{time:'2 to 3 am'}],
  ['np-jayashree','Jayashree','reg-npl',null,'In the dapha schedule.',[],[],{time:'7 to 9 am'}],
  ['np-bibhas','Bibhas','reg-npl',null,'Placed at midday, unlike Hindustani Vibhas, which belongs to dawn.',[],[],{time:'Noon to 1 pm'}],
  ['np-asavari','Asavari','reg-npl',null,'In the dapha schedule.'+sameName('Asavari'),[],[],{time:'1 to 2 pm'}],
@@ -1245,9 +1254,9 @@ const REG = [
  ['np-vasanta','Vasanta','reg-npl',null,'Played to Nepal’s head of state at Nasal Chok on Vasant Panchami.'+sameName('Basant'),[],[],{time:'Spring: Shree Panchami to Buddha Jayanti'}],
 ];
 const REGSRC = {
- 'reg-asm':[U('Wikipedia: Borgeet','https://en.wikipedia.org/wiki/Borgeet'),U('Sankaradeva.com: ragas of the Bargit','https://sankaradeva.com/?p=261'),U('The Sentinel: musical beauty of Ankiya Bhaona','https://sentinelassam.com/more-news/editorial/musical-beauty-of-ankiya-bhaona')],
+ 'reg-asm':[U('Wikipedia: Borgeet','https://en.wikipedia.org/wiki/Borgeet'),U('Sankaradeva.com: ragas of the Bargit','https://sankaradeva.com/?p=261'),U('The Sentinel: musical beauty of Ankiya Bhaona','https://sentinelassam.com/more-news/editorial/musical-beauty-of-ankiya-bhaona'),U('The Sentinel: Borgeet, ragas of spirituality','https://www.sentinelassam.com/more-news/editorial/borgeet-ragas-of-spirituality')],
  'reg-mni':[U('Imphal Review: Manipuri Vaishnava music','https://imphalreviews.in/manipuri-vaishnava-music-and-the-sattriya-ojapali-music-of-assam-a-fresh-look-part-1/')],
- 'reg-ksh':[U('IJIH: Sufiana music of Kashmir','https://ijih.org/volumes/article/609'),U('Fair Observer: Ustad Ramzan Joo','https://www.fairobserver.com/world-news/india-news/learn-more-about-miraculous-kashmiri-music-and-ustaad-ramzan-joo/')],
+ 'reg-ksh':[U('IJIH: Sufiana music of Kashmir','https://ijih.org/volumes/article/609'),U('Fair Observer: Ustad Ramzan Joo','https://www.fairobserver.com/world-news/india-news/learn-more-about-miraculous-kashmiri-music-and-ustaad-ramzan-joo/'),U('University of Kashmir: BPA Sufiyana Santoor syllabus','https://imfa.uok.edu.in/Files/115980e9-9bab-4c6a-834c-de9c5cc173f8/Menu/BPA_SUFIYANASANTOOR_9a9e9cc8-8e7d-43f5-b4a0-aa4891330315.pdf')],
  'reg-pak':[U('Scroll: Pahadi','https://scroll.in/magazine/857790/scroll_in'),U('Raga Junglism: Pahadi','https://ragajunglism.org/ragas/pahadi/'),U('Raga Junglism: Sindhi Bhairavi','https://ragajunglism.org/ragas/sindhi-bhairavi/'),U('Wikipedia: Kafi','https://en.wikipedia.org/wiki/Kafi'),U('Wikipedia: Kafi (raga)','https://en.wikipedia.org/wiki/Kafi_(raga)'),U('Wikipedia: Sindhi music','https://en.wikipedia.org/wiki/Sindhi_music')],
  'reg-npl':[U('Wikipedia: Dapha music','https://en.wikipedia.org/wiki/Dapha_music'),U('Wikipedia: Newar music','https://en.wikipedia.org/wiki/Newar_music'),U('Wikipedia: Malshree dhun','https://en.wikipedia.org/wiki/Malshree_dhun')],
 };
@@ -1260,12 +1269,12 @@ function byId0(p){ const g = N.find(d=>d.id===p); return g ? g.short : ''; }
 // ---- Afghan ragas (John Baily's Online Afghan Rubab Tutor) ----
 const OART = [U('John Baily, Online Afghan Rubab Tutor','https://www.oart.eu'),U('OART: tuning','https://oart.eu/tuning'),U('OART: melody','https://oart.eu/melody'),U('OART: Bairami','https://oart.eu/naghmayekashalrepertory/bairami'),U('Wikipedia: Mohammad Hussain Sarahang','https://en.wikipedia.org/wiki/Mohammad_Hussain_Sarahang')];
 const AF = [
- ['af-bairami','Bairami','S r g m P d n',null,null,'The Afghan name for Bhairavi, and the most common mode in Afghan music, with every variable note flat. Often played starting from Re (‘rekap’). With Yeman it is sometimes called the Mother of all rags.',[['eq','bhairavi-h']],[0,1,3]],
+ ['af-bairami','Bairami','S r g m P d n',null,null,'The Afghan name for Bhairavi, and the most common mode in Afghan music, with every variable note flat. Often played starting from Re (‘rekap’). With Yeman it is sometimes called the Mother of all ragas.',[['eq','bhairavi-h']],[0,1,3]],
  ['af-beiru','Beiru',null,null,null,'The Afghan name for Bhairav.',[['eq','bhairav']],[0]],
- ['af-yeman','Yeman','S R G M P D N',null,null,'The Afghan Yaman, sometimes called the Father of all rags.',[['eq','yaman']],[1]],
+ ['af-yeman','Yeman','S R G M P D N',null,null,'The Afghan Yaman, sometimes called the Father of all ragas.',[['eq','yaman']],[1]],
  ['af-des','Des','S R G m P D n N',"S R m P N S'","S' n D P m G R S",'Ascent and descent as given in Baily’s rubab tutor.',[['eq','des']],[2]],
  ['af-asa','Asa','S R G m P D N',"S R m P D S'","S' N D P m G R S",'A rag of the naghma-ye kashal repertoire. Compare Asa in Gurmat Sangeet, which has the same scale.',[['kin','g-asa']],[2]],
- ['af-pilu','Pilu','S R g G m P D n N',"S G m P N S'","S' n D P m g R S",'Ascent and descent from Baily’s rubab tutor, converted from his sargam.',[],[2]],
+ ['af-pilu','Pilu','S R g G m P D n N',"S g m P N S'","S' n D P m g R S",'Ascent and descent from Baily’s rubab tutor, converted from his sargam.',[],[2]],
  ['af-kesturi','Kesturi',null,null,null,'One of the three main melodic modes of Pashtun music, with Bairami and Pari.',[],[0]],
  ['af-pari','Pari',null,null,null,'One of the three main melodic modes of Pashtun music.',[],[0]],
  ['af-hazra','Hazra',null,null,null,'A raga created by Ustad Mohammad Hussain Sarahang.',[],[4]],
@@ -1681,7 +1690,7 @@ function renderThaat(){
     const dots = HL.map((h,i)=>`<circle class="d${on.has(i)?' o':''}" cx="${(p.x-33+i*6).toFixed(1)}" cy="${(p.y+NR+9).toFixed(1)}" r="2.2"/>`).join('');
     svg += `<g class="tnode" data-go="${d.id}" data-th="${d.id}" tabindex="0" role="button" aria-label="${d.n}"><circle class="b" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${NR}"/><text x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}" text-anchor="middle" dominant-baseline="central">${d.n.replace(' thaat','')}</text>${dots}</g>`;
   });
-  let html = `<div class="tring"><svg class="tsvg" viewBox="60 50 520 525" role="group" aria-label="The ten thaats as a chain, each one note away from its neighbours">${svg}</svg>
+  let html = `<div class="tring"><svg class="tsvg" viewBox="60 50 520 525" role="group" aria-label="The ten thaats as a chain, linked where they differ by one note">${svg}</svg>
     <p class="tcap">Each <button type="button" class="term" data-term="thaat">thaat</button> is a seven-note parent scale. Each line changes one note. Going clockwise from Kalyan the notes get flatter, one at a time, down to Bhairavi. Bhairav sits off the circle, one note from Poorvi.</p></div>`;
   [...RING.filter(Boolean),'bhairav'].forEach(t=>{
     const d = byId.get('th-'+t), m = byId.get(THMELA[d.id]);
@@ -1753,13 +1762,13 @@ function renderAllBody(){
 // ---------- views ----------
 const VIEWS = ['scale','time','tree','all','thaat','artists','history'];
 const VNOTE = {
-  thaat:'The ten Hindustani thaats (parent scales), each one note away from its neighbours. Pick one to hear it and see its ragas.',
+  thaat:'The ten Hindustani thaats (parent scales), linked where they differ by one note. Pick one to hear it and see its ragas.',
   scale:'Each row is one parent scale, in melakarta order. Ragas that are the same across traditions sit on the same shaded line.',
   time:'Hindustani ragas by the hour of the day they belong to, then by season.',
-  tree:'Every raga traced back to its tradition. Click a name to see its lineage and relatives.',
+  tree:'Each raga here traced back to its tradition. Tap a name to see its lineage and relatives.',
   all:'Every entry in the Raga Tree. Filter, then sort by any column.',
-  history:'How raga theory grew over two thousand years, and the old raga-ragini family.',
-  artists:'Musicians heard in archive concert recordings, with the ragas they perform. Click a raga to open it.'};
+  history:'How raga theory grew over three thousand years, and the old raga-ragini family.',
+  artists:'Musicians heard in archive concert recordings, with the ragas they perform. Tap a raga to open it.'};
 let view = 'scale', cur = null, pendingScroll = false;
 const gridEl = document.getElementById('grid');
 function setView(v, save=true){
@@ -1986,15 +1995,15 @@ function fillKritis(d){
 // ---------- history view ----------
 const WP = t => 'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'));
 const TIMELINE = [
- ['c. 1500–1000 BCE','The Samaveda','Vedic hymns set to chant, sung on a small set of pitches. Later writers trace Indian melody back to them.','Samaveda'],
+ ['c. 1200–1000 BCE','The Samaveda','Vedic hymns set to chant, sung on a small set of pitches. Later writers trace Indian melody back to them.','Samaveda'],
  ['c. 200 BCE – 200 CE','Bharata’s Natya Shastra','A treatise on theatre that sets out the 22 shrutis (microtonal steps), the two parent scales (gramas), the melodic types called jatis, and the theory of rasa: the moods an art work evokes.','Natya Shastra'],
  ['c. 6th–9th century','Tamil panns','The Tevaram hymns are sung in panns, Tamil melodic modes. Several survive as Carnatic ragas.','Pann'],
  ['c. 6th–8th century','Matanga’s Brihaddeshi','The first text to speak directly of the raga, and to separate classical (marga) from regional (desi) music. It also introduced singing note syllables (sargam).','Brihaddeshi'],
- ['13th century','Sharngadeva’s Sangita Ratnakara','Written at the Yadava court in Devagiri. Both Hindustani and Carnatic musicians treat it as the defining early text, and it is the first to name a presiding deity for each raga.','Sangita Ratnakara'],
- ['14th–16th century','North and South drift apart','Persian and Central Asian influence at the Delhi Sultanate and Mughal courts shapes northern music, while the southern tradition develops on its own path.','Hindustani classical music'],
- ['c. 1550','Ramamatya’s Svaramelakalanidhi','The first mela system: ragas grouped under parent scales.','Melakarta'],
+ ['13th century','Sharngadeva’s Sangita Ratnakara','Written at the Yadava court in Devagiri. Both Hindustani and Carnatic musicians treat it as the defining early text.','Sangita Ratnakara'],
+ ['c. 13th–16th century','North and South drift apart','Persian and Central Asian influence at the Delhi Sultanate and Mughal courts shapes northern music, while the southern tradition develops on its own path.','Hindustani classical music'],
+ ['c. 1550','Ramamatya’s Svaramelakalanidhi','An early, influential mela system: ragas grouped under parent scales.','Melakarta'],
  ['1570','Kshemakarna’s Ragamala','A Sanskrit poem describing six male ragas, each with wives (raginis) and sons (ragaputras): the raga family pictured in ragamala paintings.','Ragamala paintings'],
- ['16th century','Tansen at Akbar’s court','The most celebrated musician of Mughal India. Darbari Kanada, Miyan ki Malhar and Miyan ki Todi carry his name.','Tansen'],
+ ['16th century','Tansen at Akbar’s court','The most celebrated musician of Mughal India. Miyan ki Malhar and Miyan ki Todi carry his name, and Darbari Kanada is credited to him.','Tansen'],
  ['16th–17th century','Ragamala paintings','Painted sets of ragas and raginis, each with its colour, mood, season and time of day, made at Rajput, Deccan, Mughal and Pahari courts.','Ragamala paintings'],
  ['mid-17th century','Venkatamakhin’s Chaturdandiprakashika','Sets out the 72 melakartas: every possible seven-note parent scale. Govindacharya later standardised the scales and their names, as used today.','Chaturdandiprakashika'],
  ['late 18th – 19th century','The Carnatic Trinity','Tyagaraja, Muthuswami Dikshitar and Syama Sastri compose the core of the Carnatic kriti repertoire.','Trinity of Carnatic music'],
@@ -2016,7 +2025,7 @@ function renderHistory(){
   const nm = n => { const id = NK.get(nkey(n)); return id ? `<button type="button" class="hl" data-go="${id}">${esc(n)}</button>` : esc(n); };
   el.innerHTML = `<ol class="tl">${TIMELINE.map(([when,what,txt,wp])=>`<li><p class="tw">${esc(when)}</p><p class="tt">${esc(what)}</p><p class="tx">${gloss(esc(txt))} <a href="${WP(wp)}" target="_blank" rel="noopener">${esc(wp)} ↗</a></p></li>`).join('')}</ol>
   <h3 class="hh">The raga family of the ragamalas</h3>
-  <p class="svkey">From the 14th century, ragas were imagined as people: six male ragas, one for each season, each with five wives (raginis) and eight sons. Lists differ from text to text; this is the one Wikipedia gives, after the Ragamala tradition that begins with Kshemakarna (1570). Names that match a raga in the tree are linked, but the old raga of a name is not always today’s raga.</p>
+  <p class="svkey">From the 14th century, ragas were imagined as people: six male ragas, one for each season, each with five wives (raginis) and eight sons. Lists differ from text to text; this is the one Wikipedia gives (Kshemakarna’s text of 1570, for example, gives Sri six raginis and nine sons). Names that match a raga in the tree are linked, but the old raga of a name is not always today’s raga.</p>
   <div class="rgm">${RAGAMALA.map(([r,w,s])=>`<div class="rgf"><p class="rgn">${nm(r)}</p><p class="rgl"><span>Raginis</span> ${w.map(nm).join(', ')}</p><p class="rgl"><span>Sons</span> ${s.map(nm).join(', ')}</p></div>`).join('')}</div>
   <p class="stripnote">Source: <a href="${WP('Ragamala paintings')}" target="_blank" rel="noopener">Wikipedia: Ragamala paintings ↗</a> (CC BY-SA).</p>`;
 }
