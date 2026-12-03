@@ -2260,7 +2260,8 @@ function show(id){
     }
   }
 }
-function fromHash(){ const id = decodeURIComponent(location.hash.slice(1)); show(byId.has(id)?id:'yaman'); }
+function fromHash(){ const id = decodeURIComponent(location.hash.slice(1)); show(byId.has(id)?id:'yaman');
+  try{ if(window.parent!==window && location.hash) window.parent.postMessage({ragaTreeHash:location.hash},'https://nabilrahman.com'); }catch(e){} }
 window.addEventListener('hashchange',fromHash);
 renderScale(); renderTime(); renderThaat(); renderAllShell();
 let savedView = 'tree'; try{ savedView = localStorage.getItem('rt-view2') || 'tree'; }catch(e){}
